@@ -556,3 +556,260 @@ a:hover { border-color: var(--ink); }
   text-transform: uppercase;
   color: var(--ink-dim);
 }
+
+/* ── Credential card (meishi) hero ─────────────────────────── */
+
+.hero-stage {
+  min-height: calc(100svh - 78px);
+  display: grid;
+  place-items: center;
+  align-content: center;
+  gap: 28px;
+  padding: clamp(40px, 6vw, 80px) 0;
+  border-bottom: 1px solid var(--rule);
+}
+
+.card-scene {
+  perspective: 1600px;
+  width: min(680px, 100%);
+}
+
+.idcard {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1.586 / 1;
+  transform-style: preserve-3d;
+  transition: transform 700ms cubic-bezier(0.2, 0.8, 0.2, 1);
+  cursor: pointer;
+  outline: none;
+}
+.idcard.is-flipped { transform: rotateY(180deg); }
+.idcard:focus-visible .idcard__face { border-color: var(--accent); }
+
+.idcard__face {
+  position: absolute;
+  inset: 0;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  border: 1px solid var(--rule-strong);
+  background:
+    radial-gradient(120% 140% at 20% 0%, #161616 0%, #0d0d0d 45%, #090909 100%);
+  border-radius: 14px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  padding: clamp(18px, 3.4vw, 34px) clamp(20px, 3.8vw, 40px);
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.04) inset,
+    0 30px 80px rgba(0, 0, 0, 0.55);
+}
+.idcard__face--back { transform: rotateY(180deg); }
+
+/* faint guilloché-like texture */
+.idcard__face::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    repeating-linear-gradient(115deg, rgba(255,255,255,0.012) 0 1px, transparent 1px 7px),
+    repeating-linear-gradient(25deg, rgba(201,169,97,0.02) 0 1px, transparent 1px 9px);
+  pointer-events: none;
+}
+
+/* moving sheen */
+.idcard__face::after {
+  content: "";
+  position: absolute;
+  inset: -60%;
+  background: linear-gradient(105deg,
+    transparent 42%,
+    rgba(255, 255, 255, 0.045) 50%,
+    transparent 58%);
+  transform: translateX(-55%) rotate(0.001deg);
+  transition: transform 900ms ease;
+  pointer-events: none;
+}
+.idcard:hover .idcard__face::after { transform: translateX(55%); }
+
+.idcard__topline {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: var(--mono);
+  font-size: clamp(8.5px, 1.3vw, 10.5px);
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--ink-dim);
+  position: relative;
+}
+.idcard__topline b {
+  color: var(--accent);
+  font-weight: 500;
+}
+
+.idcard__body {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: clamp(16px, 3vw, 32px);
+  position: relative;
+  padding: clamp(10px, 2vw, 18px) 0;
+}
+
+.idcard__photo {
+  width: clamp(72px, 15vw, 128px);
+  aspect-ratio: 1 / 1;
+  border: 1px solid var(--rule-strong);
+  border-radius: 8px;
+  overflow: hidden;
+  flex: none;
+  background: #000;
+}
+.idcard__photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(28%) contrast(1.04);
+}
+
+.idcard__id { min-width: 0; }
+
+.idcard__name {
+  font-family: var(--sans);
+  font-weight: 500;
+  font-size: clamp(19px, 3.6vw, 32px);
+  letter-spacing: 0.02em;
+  color: var(--ink);
+  text-transform: uppercase;
+  margin: 0;
+  line-height: 1.1;
+}
+
+.idcard__kana {
+  font-size: clamp(10px, 1.7vw, 13px);
+  color: var(--ink-dim);
+  letter-spacing: 0.34em;
+  margin-top: 6px;
+}
+
+.idcard__role {
+  font-family: var(--mono);
+  font-size: clamp(8.5px, 1.4vw, 11px);
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-top: clamp(8px, 1.6vw, 14px);
+}
+
+.idcard__holdings {
+  font-family: var(--mono);
+  font-size: clamp(8px, 1.25vw, 10px);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ink-mute);
+  margin-top: clamp(6px, 1.2vw, 10px);
+  line-height: 1.8;
+}
+
+.idcard__bottomline {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  font-family: var(--mono);
+  font-size: clamp(8px, 1.25vw, 10px);
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--ink-dim);
+  position: relative;
+}
+
+.status-dot {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--ink-mute);
+}
+.status-dot::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #4ade80;
+  box-shadow: 0 0 8px rgba(74, 222, 128, 0.7);
+  animation: pulse 2.4s ease-in-out infinite;
+}
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.35; }
+}
+
+/* back face */
+.idcard__face--back { justify-content: space-between; }
+
+.idcard__backbody {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: clamp(8px, 1.6vw, 14px);
+  position: relative;
+}
+
+.idcard__backline {
+  font-family: var(--mono);
+  font-size: clamp(8.5px, 1.3vw, 10.5px);
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--ink-dim);
+}
+
+.idcard__email {
+  font-family: var(--sans);
+  font-weight: 300;
+  font-size: clamp(16px, 3vw, 26px);
+  letter-spacing: 0.01em;
+  color: var(--ink);
+  border: 0;
+  word-break: break-all;
+}
+.idcard__email:hover { color: var(--accent); }
+
+.idcard__backnote {
+  font-size: clamp(11px, 1.6vw, 13.5px);
+  color: var(--ink-mute);
+  max-width: 44ch;
+  line-height: 1.65;
+}
+
+.hero-hint {
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: var(--ink-dim);
+  text-align: center;
+}
+
+@media (max-width: 560px) {
+  .idcard { aspect-ratio: auto; }
+  .idcard__face { position: relative; min-height: 100%; }
+  .idcard__face--back { position: absolute; }
+  .idcard__body { flex-direction: column; align-items: flex-start; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .idcard { transition: none; }
+  .status-dot::before { animation: none; }
+  .idcard__face::after { display: none; }
+}
+
+/* ── Small-screen masthead ─────────────────────────────────── */
+
+@media (max-width: 640px) {
+  .masthead { padding: 14px 0 12px; }
+  .masthead__row { flex-wrap: wrap; gap: 8px 16px; }
+  .wordmark { gap: 10px; }
+  .wordmark__meta { display: none; }
+  .nav { gap: 18px; font-size: 12.5px; }
+}
