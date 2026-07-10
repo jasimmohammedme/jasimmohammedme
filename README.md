@@ -1,4 +1,4 @@
-# jasimmohammed.com
+# jasimmohammed.co
 
 Personal site for Jasim Mohammed — Founder & CEO of Red Dot Consultancy and
 Scale Virtual, and owner of Red Pacific Enterprises TM.
@@ -46,7 +46,7 @@ Static site. No framework. Dark, editorial, restrained.
 4. **LinkedIn URL.** In `index.html`, the JSON-LD `sameAs` array has a
    placeholder LinkedIn URL. Replace with your real profile URL.
 
-5. **Domain.** All canonical URLs assume `jasimmohammed.com`. If you use a
+5. **Domain.** All canonical URLs assume `jasimmohammed.co`. If you use a
    different domain, search-and-replace across the repo.
 
 ## Adding a journal entry

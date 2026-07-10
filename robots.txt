@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://jasimmohammed.com/sitemap.xml
+Sitemap: https://jasimmohammed.co/sitemap.xml
