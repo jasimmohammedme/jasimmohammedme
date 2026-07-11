@@ -9,45 +9,40 @@ A single, dark, minimal static page. No framework, no build step.
 
 ```
 /
-├── index.html            The page (photo, name, roles, email, YouTube, subscribe)
+├── index.html                 The entire site — one self-contained file
+│                              (inlined CSS, subset Inter font, base64 photo)
 ├── assets/
-│   ├── css/site.css      All styling
-│   ├── js/site.js        Newsletter form UX + footer year
-│   └── img/portrait.jpg  Profile photo
-├── robots.txt            Allows all; points to sitemap
-├── sitemap.xml           Single URL (the root)
-├── vercel.json           Clean URLs, legacy redirects, cache + security headers
+│   └── img/jasim-mohammed.jpg  Profile photo, used only as the og:image preview
+├── robots.txt                 Allows all; points to sitemap
+├── sitemap.xml                Single URL (the root)
+├── vercel.json                Clean URLs, legacy redirects, cache + security headers
 └── README.md
 ```
 
 ## Editing the page
 
-Everything lives in `index.html`. The pieces, top to bottom:
+The whole site is one file, `index.html`, top to bottom:
 
-| Element | Where |
-|---|---|
-| Photo | `assets/img/portrait.jpg` (square; swap the file, keep the name) |
-| Name | `.solo__name` |
-| Owner line → redpacificenterprises.com | `.solo__role` |
-| Founder line | `.solo__role--muted` |
-| Email (redpacificent@gmail.com) | `.solo__email` |
-| YouTube → youtube.com/@jasimmohammedco | `.solo__yt` |
-| Subscribe heading + line + form | `.solo__subscribe` |
+1. `<head>` — title, meta, Open Graph, favicon, inlined `@font-face` (Inter),
+   inlined CSS, and the JSON-LD `Person` block.
+2. `<body>` — photo (base64 data URI), name, Owner line, Founder line, email,
+   YouTube icon, footer.
 
-Keep the JSON-LD `Person` block in `<head>` in sync when you change the
-name, roles, email, or links — that is what Google reads to connect the
+Keep the JSON-LD `Person` block in sync with the visible text when you change
+the name, roles, email, or links — that is what Google reads to connect the
 identity when ranking the name.
 
-## Newsletter
+### Swapping the photo
 
-The subscribe form is a placeholder (`action="#"`); `site.js` shows a
-confirmation but does not store the address. To collect real signups, pick a
-provider and set the form's `action` to its embed endpoint:
+The visible photo is a base64 data URI embedded directly in `index.html` (kept
+inline so the page loads in a single request). To replace it, regenerate the
+data URI from a square image and also replace `assets/img/jasim-mohammed.jpg`,
+which is used separately as the `og:image` link-preview.
 
-- **Buttondown** — `https://buttondown.email/api/emails/embed-subscribe/USERNAME`
-- **ConvertKit / Beehiiv / Mailchimp** — use the embedded form's action URL
+### Fonts
 
-There is one form, in `index.html`.
+Inter (SIL Open Font License), subset to the glyphs the page uses and inlined
+as woff2 — no external font request, no proprietary fonts referenced.
 
 ## Deployment
 
