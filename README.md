@@ -18,16 +18,16 @@ Plain static HTML on a white page. No framework, no build step.
 │   └── img/
 │       ├── jasim-mohammed-avatar.jpg  Header photo (112px)
 │       └── jasim-mohammed.jpg         og:image for link previews (512px)
-├── feed.xml                         RSS feed of musings (linked from the nav icon)
 ├── robots.txt
 ├── sitemap.xml
 └── vercel.json                      Clean URLs, legacy redirects, cache + security headers
 ```
 
 Every page shares the same `<header>` (photo, name, "Musings on business and
-life", Home / Musings / RSS), footer, and inlined `<style>` block — keep them
-identical across pages when editing. Layout follows nithinkamath.me: 740px
-header, 710px musings list, 680px text column, 18px/28px Inter.
+life", Home / Musings), footer, and inlined `<style>` block — keep them
+identical across pages when editing. Spacing follows nithinkamath.me: 740px
+header, 710px musings list, 680px text column, 18px/28px Inter; colors
+are black/grey with soft grey link underlines.
 
 ## Adding a musing
 
@@ -36,8 +36,8 @@ header, 710px musings list, 680px text column, 18px/28px Inter.
    `BlogPosting` JSON-LD (headline, description, dates, URLs).
 3. Replace the `<time>`, `<h1>`, and article body.
 4. Add an entry at the top of the list in `musings/index.html` (day + month,
-   title link, read time, one-sentence excerpt) and to its `Blog` JSON-LD.
-5. Add the URL to `sitemap.xml` and an `<item>` to `feed.xml`.
+   title link, one-sentence excerpt) and to its `Blog` JSON-LD.
+5. Add the URL to `sitemap.xml`.
 
 ## Deployment
 
