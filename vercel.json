@@ -5,7 +5,8 @@
     { "source": "/about", "destination": "/", "permanent": true },
     { "source": "/contact", "destination": "/", "permanent": true },
     { "source": "/journal", "destination": "/", "permanent": true },
-    { "source": "/journal/:slug*", "destination": "/", "permanent": true }
+    { "source": "/journal/:slug*", "destination": "/", "permanent": true },
+    { "source": "/musings/how-to-scale-a-marketing-agency-without-increasing-headcount", "destination": "/musings/how-to-scale-an-agency-without-increasing-headcount", "permanent": true }
   ],
   "headers": [
     {
