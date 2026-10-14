@@ -1,7 +1,7 @@
 # jasimmohammed.co
 
 Personal site and writing of **Jasim Mohammed** — founder of Red Dot
-Consultancy and ScaleVirtual. *Musings on business and life.*
+Consultancy and scalevirtual. *Musings on business and life.*
 
 Plain static HTML on a white page. No framework, no build step.
 
