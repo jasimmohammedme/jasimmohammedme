@@ -9,6 +9,7 @@
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <meta name="theme-color" content="#ffffff">
 <link rel="canonical" href="https://jasimmohammed.co/">
+<link rel="alternate" type="application/rss+xml" title="Musings by Jasim Mohammed" href="https://jasimmohammed.co/feed.xml">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="Jasim Mohammed">
 <meta property="og:description" content="Jasim Mohammed works across business consulting, technology, and agency operations. Founder of Red Dot Consultancy and ScaleVirtual. Musings on business and life.">
@@ -24,49 +25,55 @@
 @font-face{font-family:Inter;font-style:normal;font-weight:400 600;font-display:swap;src:url(/assets/fonts/inter.woff2) format('woff2')}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
-body{margin:0;background:#fff;color:#1f1f1f;font:17px/1.7 Inter,sans-serif;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
-::selection{background:#1f1f1f;color:#fff}
-a{color:inherit;text-decoration:underline;text-decoration-color:#c8c8c8;text-decoration-thickness:1px;text-underline-offset:3px;transition:text-decoration-color .15s}
-a:hover{text-decoration-color:#1f1f1f}
-.w{max-width:640px;margin:0 auto;padding:0 24px}
-.hd{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid #eee}
-.hd .w{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:16px;padding-bottom:16px}
-.id{display:flex;align-items:center;gap:14px;text-decoration:none}
-.id img{width:48px;height:48px;border-radius:50%;flex:none;object-fit:cover}
-.id b{display:block;font-weight:600;font-size:17px;line-height:1.3;letter-spacing:-.01em}
-.id i{display:block;font-style:normal;font-size:14px;line-height:1.4;color:#6b6b6b}
-nav{display:flex;gap:22px;font-size:15px}
-nav a{color:#6b6b6b;text-decoration:none}
-nav a:hover,nav a[aria-current]{color:#1f1f1f}
-main.w{padding-top:48px;padding-bottom:32px}
-main p{margin:0 0 1.25em}
-h1,h2{font-weight:600;letter-spacing:-.015em;color:#111}
-h1{font-size:30px;line-height:1.25;margin:6px 0 32px}
-h2{font-size:21px;line-height:1.35;margin:44px 0 14px}
-ul{margin:0 0 1.25em;padding-left:22px}
-li{margin:0 0 .5em}
-li::marker{color:#9a9a9a}
+body{margin:0;background:#fff;color:#2d2d2d;font:18px/28px Inter,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:#1c27f9}
+.hd,.ls,.pr{margin:0 auto;padding:0 20px}
+.hd{max-width:780px;display:flex;align-items:flex-start;justify-content:space-between;gap:24px;padding-top:56px}
+.id{display:flex;align-items:flex-start;gap:30px;color:inherit;text-decoration:none}
+.id img{width:74px;height:74px;border-radius:50%;flex:none;object-fit:cover}
+.id span{margin-top:-4px}
+.id b{display:block;font-size:32px;line-height:38px;font-weight:600;color:#000;letter-spacing:-.01em;margin-bottom:5px}
+.id i{display:block;font-style:normal;color:#7d7d7d}
+nav{display:flex;align-items:center;gap:34px;margin-top:-2px;white-space:nowrap}
+nav a{text-decoration:none}
+nav .rss{color:#ee802f;display:inline-flex}
+main{padding-top:60px}
+.pr{max-width:720px}
+.ls{max-width:750px}
+p{margin:0 0 16px}
+h1{font-size:26px;line-height:34px;font-weight:400;color:#2d2d2d;margin:0 0 22px;letter-spacing:-.01em}
+.pr h1{font-size:30px;line-height:38px;font-weight:600;color:#111}
+.pr h2{font-size:21px;line-height:30px;font-weight:600;color:#111;margin:36px 0 12px}
+ul{margin:0 0 16px;padding-left:24px}
+li{margin:0 0 6px}
 strong{font-weight:600}
-time,.d{display:block;font-size:14px;color:#8a8a8a}
-.ls{list-style:none;padding:0;margin:0}
-.ls li{margin:0;padding:0 0 36px}
-.ls li+li{padding-top:36px;border-top:1px solid #eee}
-.ls h2{margin:4px 0 10px;font-size:21px}
-.ls h2 a{text-decoration:none}
-.ls h2 a:hover{text-decoration:underline;text-decoration-color:#1f1f1f}
-.ls p{margin:0;color:#4a4a4a;font-size:16px}
-.bk{display:inline-block;margin-top:24px;font-size:15px;color:#6b6b6b}
-.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-footer{border-top:1px solid #eee}
-footer p{margin:0;padding:22px 0 40px;font-size:13px;color:#8a8a8a}
-@media (max-width:560px){
-body{font-size:16px}
-.hd .w{flex-wrap:wrap;gap:10px;padding-top:12px;padding-bottom:12px}
-.id img{width:40px;height:40px}
-nav{width:100%;padding-left:54px;gap:18px}
-main.w{padding-top:32px}
-h1{font-size:25px}
-h2{font-size:19px}
+hr{border:0;border-top:1px solid #ebebeb;margin:0 0 16px}
+.pub{font-style:italic}
+.it{list-style:none;padding:0;margin:62px 0 0}
+.it li{display:grid;grid-template-columns:142px 1fr;align-items:baseline;margin:0;padding:26px 0 31px;border-bottom:1px solid #ebebeb}
+.dt{color:#7d7d7d;font-size:13px;line-height:28px;white-space:nowrap}
+.dt b{font-size:22px;font-weight:400;margin-right:4px}
+.it h2{margin:0;font-size:20px;line-height:28px;font-weight:400}
+.it h2 a{text-decoration:none}
+.it h2 a:hover{text-decoration:underline}
+.mt{display:block;color:#7d7d7d;font-size:14px;line-height:22.6px}
+.ex{margin:0;font-size:16px;line-height:24px}
+footer{text-align:center;color:#7d7d7d;font-size:14px;line-height:20px;padding:64px 20px 48px}
+@media (max-width:640px){
+body{font-size:17px;line-height:27px}
+.hd{flex-wrap:wrap;padding-top:36px;gap:14px}
+.id{gap:18px}
+.id img{width:60px;height:60px}
+.id span{margin-top:2px}
+.id b{font-size:26px;line-height:32px;margin-bottom:2px}
+.id i{font-size:16px;line-height:24px}
+nav{width:100%;padding-left:78px;gap:26px;margin-top:0}
+main{padding-top:40px}
+.pr h1{font-size:25px;line-height:32px}
+.pr h2{font-size:19px;line-height:27px}
+.it{margin-top:36px}
+.it li{grid-template-columns:1fr;padding:22px 0 24px}
+.dt{line-height:24px;margin-bottom:4px}
 }
 </style>
 <script type="application/ld+json">
@@ -107,17 +114,18 @@ h2{font-size:19px}
 </head>
 <body>
 <header class="hd">
-<div class="w">
-<a class="id" href="/"><img src="/assets/img/jasim-mohammed-avatar.jpg" alt="Jasim Mohammed" width="48" height="48"><span><b>Jasim Mohammed</b><i>Musings on business and life</i></span></a>
-<nav aria-label="Primary"><a href="/" aria-current="page">Home</a><a href="/musings">Musings</a></nav>
-</div>
+<a class="id" href="/"><img src="/assets/img/jasim-mohammed-avatar.jpg" alt="Jasim Mohammed" width="74" height="74"><span><b>Jasim Mohammed</b><i>Musings on business and life</i></span></a>
+<nav aria-label="Primary"><a href="/" aria-current="page">Home</a><a href="/musings">Musings</a><a class="rss" href="/feed.xml" aria-label="RSS feed"><svg viewBox="0 0 16 16" width="12" height="12" aria-hidden="true"><circle cx="2.5" cy="13.5" r="2.5" fill="currentColor"/><path d="M1 6a9 9 0 0 1 9 9h-2.6A6.4 6.4 0 0 0 1 8.6z" fill="currentColor"/><path d="M1 1a14 14 0 0 1 14 14h-2.6A11.4 11.4 0 0 0 1 3.6z" fill="currentColor"/></svg></a></nav>
 </header>
-<main class="w">
+<main>
+<div class="pr">
 <p>I'm Jasim. I work across business consulting, technology, and agency operations.</p>
 <p>I founded <a href="https://reddotconsultancy.co">Red Dot Consultancy</a>, where we work with established businesses on strategy and digital solutions, and <a href="https://scalevirtual.co">ScaleVirtual</a>, which helps creative agencies manage their operations and grow without complexity.</p>
 <p>I write about things I find useful, and the lessons I learn along the way.</p>
+<hr>
 <p>Find me on <a href="https://www.youtube.com/@jasimmohammedco" rel="me">YouTube</a>.</p>
+</div>
 </main>
-<footer><div class="w"><p>&copy; 2026 Jasim Mohammed. All rights reserved.</p></div></footer>
+<footer>Jasim Mohammed &copy; 2026</footer>
 </body>
 </html>

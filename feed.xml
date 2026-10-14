@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Musings by Jasim Mohammed</title>
+    <link>https://jasimmohammed.co/musings</link>
+    <description>Musings on business and life.</description>
+    <language>en</language>
+    <atom:link href="https://jasimmohammed.co/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>How to Scale a Marketing Agency Without Increasing Headcount</title>
+      <link>https://jasimmohammed.co/musings/how-to-scale-a-marketing-agency-without-increasing-headcount</link>
+      <guid isPermaLink="true">https://jasimmohammed.co/musings/how-to-scale-a-marketing-agency-without-increasing-headcount</guid>
+      <pubDate>Wed, 14 Oct 2026 00:00:00 +0000</pubDate>
+      <description>Growing a marketing agency is not just about acquiring more clients.</description>
+    </item>
+    <item>
+      <title>How Established Businesses Can Identify New Growth Opportunities</title>
+      <link>https://jasimmohammed.co/musings/how-established-businesses-can-identify-new-growth-opportunities</link>
+      <guid isPermaLink="true">https://jasimmohammed.co/musings/how-established-businesses-can-identify-new-growth-opportunities</guid>
+      <pubDate>Wed, 14 Oct 2026 00:00:00 +0000</pubDate>
+      <description>For an established business, growth is not always about selling more of the same product or spending more on advertising.</description>
+    </item>
+  </channel>
+</rss>
