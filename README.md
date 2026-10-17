@@ -1,18 +1,15 @@
 # jasimmohammed.co
 
-Personal site and writing of **Jasim Mohammed** — founder of Red Dot
-Consultancy and scalevirtual. *Musings on business and life.*
+Personal homepage of **Jasim Mohammed** — founder of Red Dot Consultancy and
+scalevirtual.
 
-Plain static HTML on a white page. No framework, no build step.
+A single white page. No framework, no build step.
 
 ## Structure
 
 ```
 /
-├── index.html                       Home: intro, YouTube link
-├── musings/
-│   ├── index.html                   List of posts (date, title, excerpt)
-│   └── <slug>.html                  One file per post
+├── index.html                       Photo, name, short intro, YouTube link
 ├── assets/
 │   ├── fonts/inter.woff2            Inter (SIL Open Font License), weights 400–600, Latin subset
 │   └── img/
@@ -23,40 +20,22 @@ Plain static HTML on a white page. No framework, no build step.
 └── vercel.json                      Clean URLs, legacy redirects, cache + security headers
 ```
 
-Every page shares the same `<header>` (photo, name, "Musings on business and
-life", Home / Musings), footer, and inlined `<style>` block — keep them
-identical across pages when editing. Spacing follows nithinkamath.me: 740px
-header, 710px musings list, 680px text column, 18px/28px Inter; colors
-are black/grey with soft grey link underlines.
+## Editing
 
-## Adding a musing
-
-1. Copy an existing file in `musings/` to `musings/<new-slug>.html`.
-2. Update `<title>`, meta description, canonical, `og:*` tags, and the
-   `BlogPosting` JSON-LD (headline, description, dates, URLs).
-3. Replace the `<time>`, `<h1>`, and article body.
-4. Add an entry at the top of the list in `musings/index.html` (day + month,
-   title link, one-sentence excerpt) and to its `Blog` JSON-LD.
-5. Add the URL to `sitemap.xml`.
+Everything is in `index.html` — the header (photo + name), the intro
+paragraphs, and the inlined `<style>`. Keep the JSON-LD `Person` block in
+`<head>` in sync when the name, links, or email change.
 
 ## Deployment
 
 Hosted on **Vercel**, auto-deploying from `main`. Output is the repo root.
-`cleanUrls` serves `/musings/<slug>` from `musings/<slug>.html`. Legacy paths
-(`/about`, `/contact`, `/journal/*`) 301-redirect to `/`.
-
-Files under `/assets` are served with a one-year immutable cache, so if you
-replace a font or image, give it a new filename and update the references.
-
-## SEO
-
-Each page has a canonical URL, Open Graph tags, and JSON-LD (`Person` on the
-home page, `Blog` on the musings list, `BlogPosting` on each post).
-`sitemap.xml` is submitted in Google Search Console.
+Legacy paths (`/about`, `/contact`, `/journal/*`, `/musings/*`) 301-redirect
+to `/`. Files under `/assets` are served with a one-year immutable cache, so
+give a replaced font or image a new filename.
 
 ## Local preview
 
 ```bash
 python3 -m http.server 8000
-# open http://localhost:8000  (post links need the .html suffix locally)
+# open http://localhost:8000
 ```
