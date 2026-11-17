@@ -9,7 +9,8 @@ A single white page. No framework, no build step.
 
 ```
 /
-├── index.html                       Photo, name, short intro, YouTube link
+├── index.html                       Photo, name, short intro, YouTube link, Writings link
+├── writings/index.html             Writings page (placeholder: "See you soon.", noindex)
 ├── assets/
 │   ├── fonts/inter.woff2            Inter (SIL Open Font License), weights 400–600, Latin subset
 │   └── img/
@@ -22,9 +23,12 @@ A single white page. No framework, no build step.
 
 ## Editing
 
-Everything is in `index.html` — the header (photo + name), the intro
-paragraphs, and the inlined `<style>`. Keep the JSON-LD `Person` block in
-`<head>` in sync when the name, links, or email change.
+The home page is `index.html` — the header (photo + name + Writings link),
+the intro paragraphs, and the inlined `<style>`. `writings/index.html` is a
+placeholder sharing the same header/style; it is `noindex` until there is real
+writing to publish (then drop the noindex and add it to `sitemap.xml`). Keep
+the JSON-LD `Person` block in `index.html` in sync when the name, links, or
+email change.
 
 ## Deployment
 
