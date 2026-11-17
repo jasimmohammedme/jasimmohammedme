@@ -29,18 +29,24 @@ body{margin:0;background:#fff;color:#1f1f1f;font:18px/28px Inter,sans-serif;-web
 a{color:inherit;text-decoration:underline;text-decoration-color:#c8c8c8;text-decoration-thickness:1px;text-underline-offset:3px;transition:text-decoration-color .15s}
 a:hover{text-decoration-color:#1f1f1f}
 .hd,.pr{max-width:720px;margin:0 auto;padding:0 20px}
-.hd{display:flex;align-items:center;gap:26px;padding-top:56px}
-.hd img{width:74px;height:74px;border-radius:50%;flex:none;object-fit:cover}
-.hd b{font-size:32px;line-height:38px;font-weight:600;color:#111;letter-spacing:-.01em}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-top:56px}
+.id{display:flex;align-items:center;gap:26px;flex:0 1 auto;min-width:0;text-decoration:none;color:inherit}
+.id img{width:74px;height:74px;border-radius:50%;flex:none;object-fit:cover}
+.id b{font-size:32px;line-height:38px;font-weight:600;color:#111;letter-spacing:-.01em}
+nav a{color:#6b6b6b;text-decoration:none;font-size:16px;white-space:nowrap}
+nav a:hover,nav a[aria-current]{color:#1f1f1f}
 main{padding-top:52px}
 p{margin:0 0 16px}
 hr{border:0;border-top:1px solid #eee;margin:0 0 16px}
+.soon{color:#8a8a8a;font-size:15px;line-height:22px}
 footer{text-align:center;color:#8a8a8a;font-size:14px;line-height:20px;padding:64px 20px 48px}
 @media (max-width:640px){
 body{font-size:17px;line-height:27px}
-.hd{padding-top:40px;gap:20px}
-.hd img{width:60px;height:60px}
-.hd b{font-size:26px;line-height:32px}
+.hd{padding-top:40px;gap:16px}
+.id{gap:16px}
+.id img{width:58px;height:58px}
+.id b{font-size:23px;line-height:29px}
+nav a{font-size:15px}
 main{padding-top:40px}
 }
 </style>
@@ -82,8 +88,8 @@ main{padding-top:40px}
 </head>
 <body>
 <header class="hd">
-<img src="/assets/img/jasim-mohammed-avatar.jpg" alt="Jasim Mohammed" width="74" height="74">
-<b>Jasim Mohammed</b>
+<a class="id" href="/"><img src="/assets/img/jasim-mohammed-avatar.jpg" alt="Jasim Mohammed" width="74" height="74"><b>Jasim Mohammed</b></a>
+<nav aria-label="Primary"><a href="/writings">Writings</a></nav>
 </header>
 <main>
 <div class="pr">
