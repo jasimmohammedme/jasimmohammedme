@@ -9,7 +9,7 @@ A single white page. No framework, no build step.
 
 ```
 /
-├── index.html                       Photo, name, short intro, YouTube link, Writings link
+├── index.html                       Name, short intro, YouTube link, Writings link
 ├── writings/index.html             Writings page (placeholder: "See you soon.", noindex)
 ├── lists/
 │   ├── index.html                   Lists index — links to Movies, Books, Places
@@ -17,10 +17,7 @@ A single white page. No framework, no build step.
 │   ├── books.html                   Empty placeholder (noindex)
 │   └── places.html                  Empty placeholder (noindex)
 ├── assets/
-│   ├── fonts/inter.woff2            Inter (SIL Open Font License), weights 400–600, Latin subset
-│   └── img/
-│       ├── jasim-mohammed-avatar.jpg  Header photo (112px)
-│       └── jasim-mohammed.jpg         og:image for link previews (512px)
+│   └── fonts/inter.woff2            Inter (SIL Open Font License), weights 400–600, Latin subset
 ├── robots.txt
 ├── sitemap.xml
 └── vercel.json                      Clean URLs, legacy redirects, cache + security headers
@@ -28,7 +25,7 @@ A single white page. No framework, no build step.
 
 ## Editing
 
-The home page is `index.html` — the header (photo + name + Writings link),
+The home page is `index.html` — the header (name + Writings / Lists links),
 the intro paragraphs, and the inlined `<style>`. `writings/index.html` and the `lists/` pages are
 placeholders sharing the same header/style; each is `noindex` until it has real
 content (then drop the noindex and add it to `sitemap.xml`). The nav links are
