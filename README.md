@@ -3,17 +3,17 @@
 Personal homepage of **Jasim Mohammed** — founder of Red Dot Consultancy and
 scalevirtual.
 
-A single white page. No framework, no build step.
+A single black page. No framework, no build step.
 
 ## Structure
 
 ```
 /
-├── index.html                       Name, large hero portrait, short intro, YouTube link, Writings link
+├── index.html                       Home: intro + scroll story (13 chapters; text fades in place, photos slide down)
 ├── writings/index.html             Writings page (placeholder: "See you soon.", noindex)
 ├── assets/
 │   ├── fonts/inter.woff2            Inter (SIL Open Font License), weights 400–600, Latin subset
-│   └── img/jasim-mohammed-portrait.jpg   Home page hero portrait
+│   └── img/                         Portrait + story/ photos (≤1400px, lazy-loaded)
 ├── robots.txt
 ├── sitemap.xml
 └── vercel.json                      Clean URLs, legacy redirects, cache + security headers
