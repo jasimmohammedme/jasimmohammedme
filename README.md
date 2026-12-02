@@ -11,11 +11,6 @@ A single white page. No framework, no build step.
 /
 ├── index.html                       Name, large hero portrait, short intro, YouTube link, Writings link
 ├── writings/index.html             Writings page (placeholder: "See you soon.", noindex)
-├── lists/
-│   ├── index.html                   Lists index — links to Movies, Books, Places
-│   ├── movies.html                  Empty placeholder (noindex)
-│   ├── books.html                   Empty placeholder (noindex)
-│   └── places.html                  Empty placeholder (noindex)
 ├── assets/
 │   ├── fonts/inter.woff2            Inter (SIL Open Font License), weights 400–600, Latin subset
 │   └── img/jasim-mohammed-portrait.jpg   Home page hero portrait
@@ -26,18 +21,17 @@ A single white page. No framework, no build step.
 
 ## Editing
 
-The home page is `index.html` — the header (name + Writings / Lists links),
-the intro paragraphs, and the inlined `<style>`. `writings/index.html` and the `lists/` pages are
-placeholders sharing the same header/style; each is `noindex` until it has real
-content (then drop the noindex and add it to `sitemap.xml`). The nav links are
-Writings and Lists; Lists is a small digital garden (Movies, Books, Places). Keep
+The home page is `index.html` — the header (name + Writings link),
+the intro paragraphs, and the inlined `<style>`. `writings/index.html` is a
+placeholder sharing the same header/style; it is `noindex` until it has real
+content (then drop the noindex and add it to `sitemap.xml`). Keep
 the JSON-LD `Person` block in `index.html` in sync when the name, links, or
 email change.
 
 ## Deployment
 
 Hosted on **Vercel**, auto-deploying from `main`. Output is the repo root.
-Legacy paths (`/about`, `/contact`, `/journal/*`, `/musings/*`) 301-redirect
+Legacy paths (`/about`, `/contact`, `/journal/*`, `/musings/*`, `/lists/*`) 301-redirect
 to `/`. Files under `/assets` are served with a one-year immutable cache, so
 give a replaced font or image a new filename.
 
