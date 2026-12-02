@@ -39,7 +39,7 @@ main{padding-top:52px}
 .locked,.locked body{height:100%;overflow:hidden;overscroll-behavior:none}
 .still .im,.still .step,.still .pstep{transition:none!important}
 .pstep{display:none}
-.scene{position:relative;height:100%;touch-action:none;display:grid;grid-template-columns:calc(min(46vw,640px) + 64px) 1fr;overflow:hidden}
+.scene{position:relative;height:100%;touch-action:none;display:grid;grid-template-columns:minmax(0,calc(min(46vw,640px) + 128px)) minmax(460px,1fr);overflow:hidden}
 .imgs{position:relative;margin:0;overflow:hidden;background:#000}
 .im{position:absolute;inset:0;margin:0;background:#000;transform:translateY(100%);transition:transform .7s cubic-bezier(.6,0,.2,1);backface-visibility:hidden}
 .im.on,.im.past{transform:none}
@@ -71,6 +71,8 @@ main{padding-top:52px}
 .rw .im{transition-duration:.3s}
 .rw .bar i{transition:none}
 .mstory{display:none}
+/* chapter year and title are not shown on the slides, only the words */
+.step .no,.step h2,.pstep .no,.pstep h2{display:none}
 @media (max-height:780px){.step[data-c]:not([data-c="0"]) p:not(.no){font-size:15px;line-height:23px;margin-bottom:10px}.step h2{font-size:23px;line-height:30px;margin-bottom:12px}.side{padding-top:40px;padding-bottom:32px}}
 @media (prefers-reduced-motion:reduce){.im,.step,.step.on,.pstep,.pstep.on{transition:none}}
 p{margin:0 0 16px}
@@ -145,7 +147,7 @@ body{font-size:16px;line-height:25px}
 <div class="scene">
 <div class="imgs">
 <figure class="im on" data-s="0" style="z-index:0"><img src="/assets/img/jasim-mohammed-portrait.jpg" alt="Jasim Mohammed" width="724" height="916" fetchpriority="high"></figure>
-<figure class="im" data-s="1" style="z-index:1"><img data-src="/assets/img/story/2011.jpg" alt="Jasim as a young boy at home, standing beside an old television"><figcaption>At home, age seven, 2011.</figcaption></figure>
+<figure class="im" data-s="1" style="z-index:1"><img data-src="/assets/img/story/2011-home.jpg" alt="Jasim as a young boy at home, standing beside an old television"><figcaption>At home, age seven, 2011.</figcaption></figure>
 <figure class="im" data-s="2" style="z-index:2"><img data-src="/assets/img/story/school.jpg" alt="Courtyard of Jasim&#x27;s school seen from an upper floor"><figcaption>My school in Thiruvananthapuram.</figcaption></figure>
 <figure class="im" data-s="3" style="z-index:3"><img data-src="/assets/img/story/2-23.jpg" alt="Laptop on a bed showing an early brand, with a book beside it"><figcaption>An early idea on the laptop, with a book nearby, 2023.</figcaption></figure>
 <figure class="im" data-s="4" style="z-index:4"><img data-src="/assets/img/story/2019.jpg" alt="Close-up of a green leaf with water drops"><figcaption>A leaf after rain, 2019.</figcaption></figure>
@@ -372,7 +374,7 @@ body{font-size:16px;line-height:25px}
 </div>
 <div class="mstory">
 <section class="mch">
-<figure class="mf"><img src="/assets/img/story/2011.jpg" alt="Jasim as a young boy at home, standing beside an old television" loading="lazy" decoding="async"><figcaption>At home, age seven, 2011.</figcaption></figure>
+<figure class="mf"><img src="/assets/img/story/2011-home.jpg" alt="Jasim as a young boy at home, standing beside an old television" loading="lazy" decoding="async"><figcaption>At home, age seven, 2011.</figcaption></figure>
 <figure class="mf"><img src="/assets/img/story/school.jpg" alt="Courtyard of Jasim&#x27;s school seen from an upper floor" loading="lazy" decoding="async"><figcaption>My school in Thiruvananthapuram.</figcaption></figure>
 <p class="no">2004 to 2016</p>
 <h2>The kid and the computer</h2>
