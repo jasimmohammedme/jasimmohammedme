@@ -2,26 +2,72 @@
   "cleanUrls": true,
   "trailingSlash": false,
   "redirects": [
-    { "source": "/about", "destination": "/", "permanent": true },
-    { "source": "/contact", "destination": "/", "permanent": true },
-    { "source": "/journal", "destination": "/", "permanent": true },
-    { "source": "/journal/:slug*", "destination": "/", "permanent": true },
-    { "source": "/musings", "destination": "/", "permanent": true },
-    { "source": "/musings/:slug*", "destination": "/", "permanent": true }
+    {
+      "source": "/about",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/contact",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/journal",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/journal/:slug*",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/musings",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/musings/:slug*",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/lists",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/lists/:slug*",
+      "destination": "/",
+      "permanent": true
+    }
   ],
   "headers": [
     {
       "source": "/assets/(.*)",
       "headers": [
-        { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
       ]
     },
     {
       "source": "/(.*)",
       "headers": [
-        { "key": "X-Content-Type-Options", "value": "nosniff" },
-        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
-        { "key": "X-Frame-Options", "value": "SAMEORIGIN" }
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        }
       ]
     }
   ]
