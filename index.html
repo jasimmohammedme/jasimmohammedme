@@ -58,12 +58,12 @@ main{padding-top:52px}
 .count{margin:28px 0 0}
 .bar{position:relative;height:20px;max-width:500px;cursor:pointer;touch-action:none;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none;transition:transform .4s cubic-bezier(.34,1.56,.64,1)}
 .bar::before,.bar i{content:"";position:absolute;left:0;right:0;top:9px;height:2px;border-radius:12px;background:#2a2a2a;transition:top .4s cubic-bezier(.34,1.56,.64,1),height .4s cubic-bezier(.34,1.56,.64,1),background .3s,box-shadow .3s}
-.bar i{background:#ededed;transform:scaleX(0);transform-origin:0 50%;transition:transform .45s cubic-bezier(.6,0,.2,1),top .4s cubic-bezier(.34,1.56,.64,1),height .4s cubic-bezier(.34,1.56,.64,1),background .3s,box-shadow .3s}
+.bar i{background:#d21502;transform:scaleX(0);transform-origin:0 50%;transition:transform .45s cubic-bezier(.6,0,.2,1),top .4s cubic-bezier(.34,1.56,.64,1),height .4s cubic-bezier(.34,1.56,.64,1),background .3s,box-shadow .3s}
 .bar:hover::before,.bar:hover i{top:8px;height:4px}
 /* press and hold: the bar sinks in and swells into a glass pill */
 .scrub .bar{transform:scale(1.035)}
 .scrub .bar::before{top:3px;height:14px;background:rgba(255,255,255,.07);-webkit-backdrop-filter:blur(12px) saturate(170%);backdrop-filter:blur(12px) saturate(170%);box-shadow:inset 0 3px 6px rgba(0,0,0,.9),inset 0 -1px 0 rgba(255,255,255,.18),0 0 0 1px rgba(255,255,255,.1),0 10px 30px rgba(255,255,255,.07)}
-.scrub .bar i{top:6px;height:8px;background:linear-gradient(180deg,#fff,#bdbdbd);box-shadow:inset 0 1px 0 #fff,inset 0 -1px 1px rgba(0,0,0,.25),0 0 14px rgba(255,255,255,.28);transition:transform .15s ease-out,top .4s cubic-bezier(.34,1.56,.64,1),height .4s cubic-bezier(.34,1.56,.64,1),background .3s,box-shadow .3s}
+.scrub .bar i{top:6px;height:8px;background:linear-gradient(180deg,#ff4a33,#d21502 55%,#a31000);box-shadow:inset 0 1px 0 rgba(255,255,255,.45),inset 0 -1px 1px rgba(0,0,0,.3),0 0 16px rgba(210,21,2,.55);transition:transform .15s ease-out,top .4s cubic-bezier(.34,1.56,.64,1),height .4s cubic-bezier(.34,1.56,.64,1),background .3s,box-shadow .3s}
 .scrub .im{transition-duration:.3s}
 .pstep .pp{display:grid}
 .pstep .pp p{grid-area:1/1;opacity:0;visibility:hidden;transition:opacity .25s ease,visibility 0s linear .25s}
