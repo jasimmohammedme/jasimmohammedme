@@ -56,20 +56,18 @@ main{padding-top:52px}
 .step h2,.pstep h2,.mch h2{font-size:26px;line-height:34px;font-weight:600;color:#fff;margin:0 0 18px;letter-spacing:-.01em}
 .step[data-c]:not([data-c="0"]) p:not(.no){font-size:16px;line-height:26px;color:#cfcfcf;margin:0 0 14px}
 .count{margin:28px 0 0}
-.bar{position:relative;height:20px;max-width:500px;cursor:pointer;touch-action:none;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none;transition:transform .4s cubic-bezier(.34,1.56,.64,1)}
-.bar::before,.bar i{content:"";position:absolute;left:0;right:0;top:9px;height:2px;border-radius:12px;background:#2a2a2a;transition:top .4s cubic-bezier(.34,1.56,.64,1),height .4s cubic-bezier(.34,1.56,.64,1),background .3s,box-shadow .3s}
-.bar i{background:#d21502;transform:scaleX(0);transform-origin:0 50%;transition:transform .45s cubic-bezier(.6,0,.2,1),top .4s cubic-bezier(.34,1.56,.64,1),height .4s cubic-bezier(.34,1.56,.64,1),background .3s,box-shadow .3s}
-.bar:hover::before,.bar:hover i{top:8px;height:4px}
-/* press and hold: the bar sinks in and swells into a glass pill */
-.scrub .bar{transform:scale(1.035)}
-.scrub .bar::before{top:3px;height:14px;background:rgba(255,255,255,.07);-webkit-backdrop-filter:blur(12px) saturate(170%);backdrop-filter:blur(12px) saturate(170%);box-shadow:inset 0 3px 6px rgba(0,0,0,.9),inset 0 -1px 0 rgba(255,255,255,.18),0 0 0 1px rgba(255,255,255,.1),0 10px 30px rgba(255,255,255,.07)}
-.scrub .bar i{top:6px;height:8px;background:linear-gradient(180deg,#ff4a33,#d21502 55%,#a31000);box-shadow:inset 0 1px 0 rgba(255,255,255,.45),inset 0 -1px 1px rgba(0,0,0,.3),0 0 16px rgba(210,21,2,.55);transition:transform .15s ease-out,top .4s cubic-bezier(.34,1.56,.64,1),height .4s cubic-bezier(.34,1.56,.64,1),background .3s,box-shadow .3s}
+.bar{position:relative;height:20px;max-width:500px;cursor:pointer;touch-action:none;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none;transition:transform .35s cubic-bezier(.34,1.56,.64,1)}
+.bar::before,.bar i{content:"";position:absolute;left:0;right:0;top:9px;height:2px;border-radius:2px;background:#2a2a2a}
+.bar i{background:#d21502;transform:scaleX(0);transform-origin:0 50%;transition:transform .45s cubic-bezier(.6,0,.2,1)}
+/* press and hold: a slight zoom only */
+.scrub .bar{transform:scale(1.04)}
+.scrub .bar i{transition:transform .12s ease-out}
 .scrub .im{transition-duration:.3s}
 .pstep .pp{display:grid}
 .pstep .pp p{grid-area:1/1;opacity:0;visibility:hidden;transition:opacity .25s ease,visibility 0s linear .25s}
 .pstep .pp p.on{opacity:1;visibility:visible;transition:opacity .45s ease .15s,visibility 0s}
 .rw .step,.rw .pstep{opacity:0!important;transition:opacity .2s!important}
-.rw .im{transition-duration:.42s}
+.rw .im{transition-duration:.3s}
 .rw .bar i{transition:none}
 .mstory{display:none}
 @media (max-height:780px){.step[data-c]:not([data-c="0"]) p:not(.no){font-size:15px;line-height:23px;margin-bottom:10px}.step h2{font-size:23px;line-height:30px;margin-bottom:12px}.side{padding-top:40px;padding-bottom:32px}}
@@ -148,9 +146,9 @@ body{font-size:16px;line-height:25px}
 <figure class="im on" data-s="0" style="z-index:0"><img src="/assets/img/jasim-mohammed-portrait.jpg" alt="Jasim Mohammed" width="724" height="916" fetchpriority="high"></figure>
 <figure class="im" data-s="1" style="z-index:1"><img data-src="/assets/img/story/2011.jpg" alt="Jasim as a young boy at home, standing beside an old television"><figcaption>At home, age seven, 2011.</figcaption></figure>
 <figure class="im" data-s="2" style="z-index:2"><img data-src="/assets/img/story/school.jpg" alt="Courtyard of Jasim&#x27;s school seen from an upper floor"><figcaption>My school in Thiruvananthapuram.</figcaption></figure>
-<figure class="im" data-s="3" style="z-index:3"><img data-src="/assets/img/story/2019.jpg" alt="Close-up of a green leaf with water drops"><figcaption>A leaf after rain, 2019.</figcaption></figure>
-<figure class="im" data-s="4" style="z-index:4"><img data-src="/assets/img/story/2022.jpg" alt="Jasim standing under tall pine trees, photographed from below"><figcaption>Among the pines, 2022.</figcaption></figure>
-<figure class="im" data-s="5" style="z-index:5"><img data-src="/assets/img/story/2-23.jpg" alt="Laptop on a bed showing an early brand, with a book beside it"><figcaption>An early idea on the laptop, with a book nearby, 2023.</figcaption></figure>
+<figure class="im" data-s="3" style="z-index:3"><img data-src="/assets/img/story/2-23.jpg" alt="Laptop on a bed showing an early brand, with a book beside it"><figcaption>An early idea on the laptop, with a book nearby, 2023.</figcaption></figure>
+<figure class="im" data-s="4" style="z-index:4"><img data-src="/assets/img/story/2019.jpg" alt="Close-up of a green leaf with water drops"><figcaption>A leaf after rain, 2019.</figcaption></figure>
+<figure class="im" data-s="5" style="z-index:5"><img data-src="/assets/img/story/2022.jpg" alt="Jasim standing under tall pine trees, photographed from below"><figcaption>Among the pines, 2022.</figcaption></figure>
 <figure class="im" data-s="6" style="z-index:6"><img data-src="/assets/img/story/2021.jpg" alt="Desktop computer in a blue-lit room showing an early brand logo"><figcaption>An early brand on my desktop, 2021.</figcaption></figure>
 <figure class="im" data-s="7" style="z-index:7"><img data-src="/assets/img/story/2023-rdc.jpg" alt="A red.dot business card held in front of a laptop showing a content calendar"><figcaption>A business card from the social media agency days, 2023.</figcaption></figure>
 <figure class="im" data-s="8" style="z-index:8"><img data-src="/assets/img/story/2023-film-edit.jpg" alt="Two people editing film footage on a computer at night"><figcaption>Editing the short film, 2023.</figcaption></figure>
@@ -159,24 +157,24 @@ body{font-size:16px;line-height:25px}
 <figure class="im" data-s="11" style="z-index:11"><img data-src="/assets/img/story/2023g.jpg" alt="Jasim playing acoustic guitar on a lit stage"><figcaption>Playing on stage in college.</figcaption></figure>
 <figure class="im" data-s="12" style="z-index:12"><img data-src="/assets/img/story/2023-guitar.jpg" alt="Close view of Jasim playing an acoustic guitar"><figcaption>Learning songs by ear.</figcaption></figure>
 <figure class="im" data-s="13" style="z-index:13"><img data-src="/assets/img/story/guitar-home.jpg" alt="Jasim with a guitar in a room with paintings on the wall"><figcaption>Practice at home.</figcaption></figure>
-<figure class="im fit" data-s="14" style="z-index:14"><img data-src="/assets/img/story/job.jpg" alt="Email reply asking Jasim when he is available for an interview for a social media role"><figcaption>The interview reply, November 2024.</figcaption></figure>
-<figure class="im" data-s="15" style="z-index:15"><img data-src="/assets/img/story/2025k.jpg" alt="Office desks with computers and a screen showing a studio logo"><figcaption>The agency office in Kochi, 2025.</figcaption></figure>
-<figure class="im" data-s="16" style="z-index:16"><img data-src="/assets/img/story/2025.jpg" alt="Silhouette of Jasim against a dark blue evening sky"><figcaption>Evening on a hilltop, 2025.</figcaption></figure>
-<figure class="im" data-s="17" style="z-index:17"><img data-src="/assets/img/story/lets-watch-the-clouds.jpg" alt="A stone bench on a hilltop under a sky full of clouds"><figcaption>Let&#x27;s watch the clouds.</figcaption></figure>
+<figure class="im" data-s="14" style="z-index:14"><img data-src="/assets/img/story/yaracorp.jpg" alt="Desktop computer at home showing the Yaracorp name on screen"><figcaption>Yaracorp, the earlier group idea.</figcaption></figure>
+<figure class="im" data-s="15" style="z-index:15"><img data-src="/assets/img/story/2023-cards.jpg" alt="Red Pacific Enterprises and red.dot business cards on a wooden table"><figcaption>The first Red Pacific cards, 2023.</figcaption></figure>
+<figure class="im" data-s="16" style="z-index:16"><img data-src="/assets/img/story/2024.jpg" alt="Laptop showing a Red Pacific Enterprises document cover"><figcaption>A Red Pacific document, 2024.</figcaption></figure>
+<figure class="im fit" data-s="17" style="z-index:17"><img data-src="/assets/img/story/redpacific-wordmark.jpg" alt="RedPacific wordmark in black on white"><figcaption>The Red Pacific wordmark today.</figcaption></figure>
 <figure class="im" data-s="18" style="z-index:18"><img data-src="/assets/img/story/reddot-foundations-2024.jpg" alt="Jasim and a friend at a desk holding a whiteboard with plans written on it"><figcaption>Planning Red Dot, 2024.</figcaption></figure>
 <figure class="im" data-s="19" style="z-index:19"><img data-src="/assets/img/story/2024-red-branding.jpg" alt="Laptop screen showing the red.dot brand colours"><figcaption>The new Red Dot brand, 2024.</figcaption></figure>
 <figure class="im" data-s="20" style="z-index:20"><img data-src="/assets/img/story/2024-office.jpg" alt="Laptop and keyboard on a small desk by a window"><figcaption>The first office, at home.</figcaption></figure>
-<figure class="im" data-s="21" style="z-index:21"><img data-src="/assets/img/story/2026.jpg" alt="Desk with two monitors and a laptop showing code and terminals"><figcaption>My desk, 2026.</figcaption></figure>
-<figure class="im" data-s="22" style="z-index:22"><img data-src="/assets/img/story/img_8849.jpg" alt="Laptops and a monitor showing workflow diagrams and messages"><figcaption>Mapping client workflows.</figcaption></figure>
-<figure class="im" data-s="23" style="z-index:23"><img data-src="/assets/img/story/analysis-and-trading.jpg" alt="Laptop showing a market chart in a dark room, with Red Dot Consultancy on the screens behind"><figcaption>Analysis and markets.</figcaption></figure>
-<figure class="im" data-s="24" style="z-index:24"><img data-src="/assets/img/story/2023-cards.jpg" alt="Red Pacific Enterprises and red.dot business cards on a wooden table"><figcaption>The first Red Pacific cards, 2023.</figcaption></figure>
-<figure class="im" data-s="25" style="z-index:25"><img data-src="/assets/img/story/2024.jpg" alt="Laptop showing a Red Pacific Enterprises document cover"><figcaption>A Red Pacific document, 2024.</figcaption></figure>
-<figure class="im" data-s="26" style="z-index:26"><img data-src="/assets/img/story/yaracorp.jpg" alt="Desktop computer at home showing the Yaracorp name on screen"><figcaption>Yaracorp, the earlier group idea.</figcaption></figure>
-<figure class="im fit" data-s="27" style="z-index:27"><img data-src="/assets/img/story/redpacific-wordmark.jpg" alt="RedPacific wordmark in black on white"><figcaption>The Red Pacific wordmark today.</figcaption></figure>
-<figure class="im" data-s="28" style="z-index:28"><img data-src="/assets/img/story/img_1437.jpg" alt="Jasim sitting among trees with a lake and hills behind him"><figcaption>By the lake.</figcaption></figure>
-<figure class="im" data-s="29" style="z-index:29"><img data-src="/assets/img/story/20251011_120902.jpg" alt="Jasim on a motorbike on a hill road overlooking a valley"><figcaption>On the road, October 2025.</figcaption></figure>
-<figure class="im" data-s="30" style="z-index:30"><img data-src="/assets/img/story/img_8132.jpg" alt="Friends on a beach looking at a camera screen together"><figcaption>With friends on the coast.</figcaption></figure>
-<figure class="im" data-s="31" style="z-index:31"><img data-src="/assets/img/story/aj0_0042.jpg" alt="Black and white side portrait of Jasim Mohammed in a hoodie"><figcaption>Portrait.</figcaption></figure>
+<figure class="im fit" data-s="21" style="z-index:21"><img data-src="/assets/img/story/job.jpg" alt="Email reply asking Jasim when he is available for an interview for a social media role"><figcaption>The interview reply, November 2024.</figcaption></figure>
+<figure class="im" data-s="22" style="z-index:22"><img data-src="/assets/img/story/2025k.jpg" alt="Office desks with computers and a screen showing a studio logo"><figcaption>The agency office in Kochi, 2025.</figcaption></figure>
+<figure class="im" data-s="23" style="z-index:23"><img data-src="/assets/img/story/aj0_0042.jpg" alt="Black and white side portrait of Jasim Mohammed in a hoodie"><figcaption>Photoshoot, March 2025.</figcaption></figure>
+<figure class="im" data-s="24" style="z-index:24"><img data-src="/assets/img/story/2025.jpg" alt="Silhouette of Jasim against a dark blue evening sky"><figcaption>Evening on a hilltop, 2025.</figcaption></figure>
+<figure class="im" data-s="25" style="z-index:25"><img data-src="/assets/img/story/lets-watch-the-clouds.jpg" alt="A stone bench on a hilltop under a sky full of clouds"><figcaption>Let&#x27;s watch the clouds.</figcaption></figure>
+<figure class="im" data-s="26" style="z-index:26"><img data-src="/assets/img/story/img_1437.jpg" alt="Jasim sitting among trees with a lake and hills behind him"><figcaption>By the lake.</figcaption></figure>
+<figure class="im" data-s="27" style="z-index:27"><img data-src="/assets/img/story/20251011_120902.jpg" alt="Jasim on a motorbike on a hill road overlooking a valley"><figcaption>On the road, October 2025.</figcaption></figure>
+<figure class="im" data-s="28" style="z-index:28"><img data-src="/assets/img/story/img_8132.jpg" alt="Friends on a beach looking at a camera screen together"><figcaption>With friends on the coast.</figcaption></figure>
+<figure class="im" data-s="29" style="z-index:29"><img data-src="/assets/img/story/img_8849.jpg" alt="Laptops and a monitor showing workflow diagrams and messages"><figcaption>Mapping client workflows.</figcaption></figure>
+<figure class="im" data-s="30" style="z-index:30"><img data-src="/assets/img/story/analysis-and-trading.jpg" alt="Laptop showing a market chart in a dark room, with Red Dot Consultancy on the screens behind"><figcaption>Analysis and markets.</figcaption></figure>
+<figure class="im" data-s="31" style="z-index:31"><img data-src="/assets/img/story/2026.jpg" alt="Desk with two monitors and a laptop showing code and terminals"><figcaption>My desk, 2026.</figcaption></figure>
 </div>
 <div class="side">
 <header class="hd">
@@ -196,16 +194,16 @@ body{font-size:16px;line-height:25px}
 <p>Around the age of 10 I started building my own websites. I also tried making video games and looked for small ways to earn money from what I made. I did not know what a software engineer was yet. I only knew I wanted to build things with computers.</p>
 </section>
 <section class="step" data-c="2" data-t="2">
-<p class="no">2017 to 2022</p>
-<h2>Always exploring</h2>
-<p>At 13 or 14 I started doing graphic design, first on my phone. From there I moved into video editing, and then into shooting my own videos and photographs. I learned Adobe Premiere Pro and DaVinci Resolve, taught myself colour grading and, for a while, called myself a cinematographer.</p>
-<p>Nature photography became a real interest. Most of this work was personal, made to learn and to see what I could do. Each of these interests left me with a skill I still use in my work today.</p>
-</section>
-<section class="step" data-c="3" data-t="3">
 <p class="no">2014 to today</p>
 <h2>Learning on my own</h2>
 <p>Most of what I know I learned outside a classroom. YouTube was my main teacher, for coding, cinematography, design, marketing, analytics and business. I took free courses on Udemy and Coursera, and over the years I have read around 50 to 60 books, many of them on business and decision making.</p>
 <p>I have never needed someone to tell me what to learn next. When something interests me, I want to understand how it works. That habit has stayed with me through every stage of my life.</p>
+</section>
+<section class="step" data-c="3" data-t="3">
+<p class="no">2017 to 2022</p>
+<h2>Always exploring</h2>
+<p>At 13 or 14 I started doing graphic design, first on my phone. From there I moved into video editing, and then into shooting my own videos and photographs. I learned Adobe Premiere Pro and DaVinci Resolve, taught myself colour grading and, for a while, called myself a cinematographer.</p>
+<p>Nature photography became a real interest. Most of this work was personal, made to learn and to see what I could do. Each of these interests left me with a skill I still use in my work today.</p>
 </section>
 <section class="step" data-c="4" data-t="4">
 <p class="no">2021 to 2024</p>
@@ -221,42 +219,42 @@ body{font-size:16px;line-height:25px}
 <p>I made a short film with a friend, shooting on the beaches near home and editing it ourselves. I also wrote and published pieces online for a while and got some encouraging responses.</p>
 </section>
 <section class="step" data-c="6" data-t="6">
-<p class="no">2024 to 2026</p>
-<h2>Inside an agency</h2>
-<p>My working life took me into agencies. I worked in social media marketing, operations and HR, and saw how businesses work from the inside.</p>
-<p>The most important stretch was about two years at an agency in Kochi. I had followed the work of the person who started it for a long time. I came across their hiring post just as I was thinking of unfollowing them on Instagram. I applied in November 2024 and got the job.</p>
-<p>There I learned how agencies handle people, processes and client relationships. Alongside the job I built my skills in UI and UX design, SEO, paid ads, copywriting, and brand and business consulting.</p>
-</section>
-<section class="step" data-c="7" data-t="7">
-<p class="no">2025</p>
-<h2>A change in direction</h2>
-<p>For a long time I thought I had to become exceptional at one thing. My taste kept growing faster than my ability to make what I imagined, and I became unhappy with some of my creative work. I stopped pursuing film, design and writing as careers.</p>
-<p>I realised the part I enjoyed most was spotting an opportunity, building something around it, finding customers and making it work. That uses my technical understanding, my creative eye and my sense for business together. I had been building small businesses since I was a child, and I decided to give it my full attention.</p>
-</section>
-<section class="step" data-c="8" data-t="8">
-<p class="no">2024 to today</p>
-<h2>Red Dot</h2>
-<p>I started Red Dot Consultancy in 2024. As I worked with more businesses, I saw that they needed someone who understood the whole business, could find the problems and could build systems for growth. That shaped Red Dot&#x27;s direction.</p>
-<p>Today Red Dot works with established businesses on consulting, software and growth, with an in-house team and a network of trusted specialists. It has worked with more than 200 clients across 6 countries. I also take on fractional leadership and consulting work with other companies.</p>
-</section>
-<section class="step" data-c="9" data-t="9">
-<p class="no">2025 to today</p>
-<h2>scalevirtual and AI</h2>
-<p>In 2025 I started scalevirtual, which provides AI-native teams to other companies. My own work has moved toward systems. I map how a business handles its leads, clients and delivery, and then build software and AI automations to support it.</p>
-<p>At Red Dot we also build our own products, Redwand CRM and Redmate. Most of my days start at this desk, with a few screens and Claude open.</p>
-</section>
-<section class="step" data-c="10" data-t="10">
 <p class="no">2023 to today</p>
 <h2>Red Pacific</h2>
 <p>I came up with the name Red Pacific in 2023. At first I simply liked how it sounded. Later it took on a meaning. The Pacific is the largest ocean in the world, and a red Pacific is something that does not exist yet. I liked the idea of an imaginary thing that could grow into something very large.</p>
 <p>I have always started several ventures and brought them under one name. Yaracorp was an earlier version of this idea. Today Red Pacific Enterprises is the group over Red Dot Consultancy and scalevirtual, and its line is &quot;We build and operate businesses that benefit people and the planet.&quot;</p>
 <p>The plan is for Red Pacific to become a properly structured holding company that builds, owns and grows businesses, each with its own leadership. I want business owners, partners and investors to see it as a serious group, and I want it to keep growing beyond my own time and involvement.</p>
 </section>
-<section class="step" data-c="11" data-t="11">
+<section class="step" data-c="7" data-t="7">
+<p class="no">2024 to today</p>
+<h2>Red Dot</h2>
+<p>I started Red Dot Consultancy in 2024. As I worked with more businesses, I saw that they needed someone who understood the whole business, could find the problems and could build systems for growth. That shaped Red Dot&#x27;s direction.</p>
+<p>Today Red Dot works with established businesses on consulting, software and growth, with an in-house team and a network of trusted specialists. It has worked with more than 200 clients across 6 countries. I also take on fractional leadership and consulting work with other companies.</p>
+</section>
+<section class="step" data-c="8" data-t="8">
+<p class="no">2024 to 2026</p>
+<h2>Inside an agency</h2>
+<p>My working life took me into agencies. I worked in social media marketing, operations and HR, and saw how businesses work from the inside.</p>
+<p>The most important stretch was about two years at an agency in Kochi. I had followed the work of the person who started it for a long time. I came across their hiring post just as I was thinking of unfollowing them on Instagram. I applied in November 2024 and got the job.</p>
+<p>There I learned how agencies handle people, processes and client relationships. Alongside the job I built my skills in UI and UX design, SEO, paid ads, copywriting, and brand and business consulting.</p>
+</section>
+<section class="step" data-c="9" data-t="9">
+<p class="no">2025</p>
+<h2>A change in direction</h2>
+<p>For a long time I thought I had to become exceptional at one thing. My taste kept growing faster than my ability to make what I imagined, and I became unhappy with some of my creative work. I stopped pursuing film, design and writing as careers.</p>
+<p>I realised the part I enjoyed most was spotting an opportunity, building something around it, finding customers and making it work. That uses my technical understanding, my creative eye and my sense for business together. I had been building small businesses since I was a child, and I decided to give it my full attention.</p>
+</section>
+<section class="step" data-c="10" data-t="10">
 <p class="no">What success means to me</p>
 <h2>Away from the desk</h2>
 <p>My idea of success is simple. I want the freedom to wake up without worrying about every operational detail, and to know that the businesses are growing and the people leading them are doing well.</p>
 <p>I want that freedom for time with family, travel, good food, films and books. I travel when I can, often by road to the hills, lakes and beaches around me, and I plan to write about these places on this site. In the long term I want to build something valuable for my family that keeps growing over generations.</p>
+</section>
+<section class="step" data-c="11" data-t="11">
+<p class="no">2025 to today</p>
+<h2>scalevirtual and AI</h2>
+<p>In 2025 I started scalevirtual, which provides AI-native teams to other companies. My own work has moved toward systems. I map how a business handles its leads, clients and delivery, and then build software and AI automations to support it.</p>
+<p>At Red Dot we also build our own products, Redwand CRM and Redmate. Most of my days start at this desk, with a few screens and Claude open.</p>
 </section>
 <section class="step" data-c="12" data-t="12">
 <p class="no">Today</p>
@@ -275,19 +273,19 @@ body{font-size:16px;line-height:25px}
 </div>
 </section>
 <section class="pstep" data-c="2">
-<p class="no">2017 to 2022</p>
-<h2>Always exploring</h2>
-<div class="pp">
-<p data-p="0">At 13 or 14 I started doing graphic design, first on my phone. From there I moved into video editing, and then into shooting my own videos and photographs. I learned Adobe Premiere Pro and DaVinci Resolve, taught myself colour grading and, for a while, called myself a cinematographer.</p>
-<p data-p="1">Nature photography became a real interest. Most of this work was personal, made to learn and to see what I could do. Each of these interests left me with a skill I still use in my work today.</p>
-</div>
-</section>
-<section class="pstep" data-c="3">
 <p class="no">2014 to today</p>
 <h2>Learning on my own</h2>
 <div class="pp">
 <p data-p="0">Most of what I know I learned outside a classroom. YouTube was my main teacher, for coding, cinematography, design, marketing, analytics and business. I took free courses on Udemy and Coursera, and over the years I have read around 50 to 60 books, many of them on business and decision making.</p>
 <p data-p="1">I have never needed someone to tell me what to learn next. When something interests me, I want to understand how it works. That habit has stayed with me through every stage of my life.</p>
+</div>
+</section>
+<section class="pstep" data-c="3">
+<p class="no">2017 to 2022</p>
+<h2>Always exploring</h2>
+<div class="pp">
+<p data-p="0">At 13 or 14 I started doing graphic design, first on my phone. From there I moved into video editing, and then into shooting my own videos and photographs. I learned Adobe Premiere Pro and DaVinci Resolve, taught myself colour grading and, for a while, called myself a cinematographer.</p>
+<p data-p="1">Nature photography became a real interest. Most of this work was personal, made to learn and to see what I could do. Each of these interests left me with a skill I still use in my work today.</p>
 </div>
 </section>
 <section class="pstep" data-c="4">
@@ -308,39 +306,6 @@ body{font-size:16px;line-height:25px}
 </div>
 </section>
 <section class="pstep" data-c="6">
-<p class="no">2024 to 2026</p>
-<h2>Inside an agency</h2>
-<div class="pp">
-<p data-p="0">My working life took me into agencies. I worked in social media marketing, operations and HR, and saw how businesses work from the inside.</p>
-<p data-p="1">The most important stretch was about two years at an agency in Kochi. I had followed the work of the person who started it for a long time. I came across their hiring post just as I was thinking of unfollowing them on Instagram. I applied in November 2024 and got the job.</p>
-<p data-p="2">There I learned how agencies handle people, processes and client relationships. Alongside the job I built my skills in UI and UX design, SEO, paid ads, copywriting, and brand and business consulting.</p>
-</div>
-</section>
-<section class="pstep" data-c="7">
-<p class="no">2025</p>
-<h2>A change in direction</h2>
-<div class="pp">
-<p data-p="0">For a long time I thought I had to become exceptional at one thing. My taste kept growing faster than my ability to make what I imagined, and I became unhappy with some of my creative work. I stopped pursuing film, design and writing as careers.</p>
-<p data-p="1">I realised the part I enjoyed most was spotting an opportunity, building something around it, finding customers and making it work. That uses my technical understanding, my creative eye and my sense for business together. I had been building small businesses since I was a child, and I decided to give it my full attention.</p>
-</div>
-</section>
-<section class="pstep" data-c="8">
-<p class="no">2024 to today</p>
-<h2>Red Dot</h2>
-<div class="pp">
-<p data-p="0">I started Red Dot Consultancy in 2024. As I worked with more businesses, I saw that they needed someone who understood the whole business, could find the problems and could build systems for growth. That shaped Red Dot&#x27;s direction.</p>
-<p data-p="1">Today Red Dot works with established businesses on consulting, software and growth, with an in-house team and a network of trusted specialists. It has worked with more than 200 clients across 6 countries. I also take on fractional leadership and consulting work with other companies.</p>
-</div>
-</section>
-<section class="pstep" data-c="9">
-<p class="no">2025 to today</p>
-<h2>scalevirtual and AI</h2>
-<div class="pp">
-<p data-p="0">In 2025 I started scalevirtual, which provides AI-native teams to other companies. My own work has moved toward systems. I map how a business handles its leads, clients and delivery, and then build software and AI automations to support it.</p>
-<p data-p="1">At Red Dot we also build our own products, Redwand CRM and Redmate. Most of my days start at this desk, with a few screens and Claude open.</p>
-</div>
-</section>
-<section class="pstep" data-c="10">
 <p class="no">2023 to today</p>
 <h2>Red Pacific</h2>
 <div class="pp">
@@ -349,12 +314,45 @@ body{font-size:16px;line-height:25px}
 <p data-p="2">The plan is for Red Pacific to become a properly structured holding company that builds, owns and grows businesses, each with its own leadership. I want business owners, partners and investors to see it as a serious group, and I want it to keep growing beyond my own time and involvement.</p>
 </div>
 </section>
-<section class="pstep" data-c="11">
+<section class="pstep" data-c="7">
+<p class="no">2024 to today</p>
+<h2>Red Dot</h2>
+<div class="pp">
+<p data-p="0">I started Red Dot Consultancy in 2024. As I worked with more businesses, I saw that they needed someone who understood the whole business, could find the problems and could build systems for growth. That shaped Red Dot&#x27;s direction.</p>
+<p data-p="1">Today Red Dot works with established businesses on consulting, software and growth, with an in-house team and a network of trusted specialists. It has worked with more than 200 clients across 6 countries. I also take on fractional leadership and consulting work with other companies.</p>
+</div>
+</section>
+<section class="pstep" data-c="8">
+<p class="no">2024 to 2026</p>
+<h2>Inside an agency</h2>
+<div class="pp">
+<p data-p="0">My working life took me into agencies. I worked in social media marketing, operations and HR, and saw how businesses work from the inside.</p>
+<p data-p="1">The most important stretch was about two years at an agency in Kochi. I had followed the work of the person who started it for a long time. I came across their hiring post just as I was thinking of unfollowing them on Instagram. I applied in November 2024 and got the job.</p>
+<p data-p="2">There I learned how agencies handle people, processes and client relationships. Alongside the job I built my skills in UI and UX design, SEO, paid ads, copywriting, and brand and business consulting.</p>
+</div>
+</section>
+<section class="pstep" data-c="9">
+<p class="no">2025</p>
+<h2>A change in direction</h2>
+<div class="pp">
+<p data-p="0">For a long time I thought I had to become exceptional at one thing. My taste kept growing faster than my ability to make what I imagined, and I became unhappy with some of my creative work. I stopped pursuing film, design and writing as careers.</p>
+<p data-p="1">I realised the part I enjoyed most was spotting an opportunity, building something around it, finding customers and making it work. That uses my technical understanding, my creative eye and my sense for business together. I had been building small businesses since I was a child, and I decided to give it my full attention.</p>
+</div>
+</section>
+<section class="pstep" data-c="10">
 <p class="no">What success means to me</p>
 <h2>Away from the desk</h2>
 <div class="pp">
 <p data-p="0">My idea of success is simple. I want the freedom to wake up without worrying about every operational detail, and to know that the businesses are growing and the people leading them are doing well.</p>
 <p data-p="1">I want that freedom for time with family, travel, good food, films and books. I travel when I can, often by road to the hills, lakes and beaches around me, and I plan to write about these places on this site. In the long term I want to build something valuable for my family that keeps growing over generations.</p>
+</div>
+</section>
+<section class="pstep" data-c="11">
+<p class="no">2025 to today</p>
+<h2>scalevirtual and AI</h2>
+<div class="pp">
+<p data-p="0">In 2025 I started scalevirtual, which provides AI-native teams to other companies. My own work has moved toward systems. I map how a business handles its leads, clients and delivery, and then build software and AI automations to support it.</p>
+<p data-p="1">At Red Dot we also build our own products, Redwand CRM and Redmate. Most of my days start at this desk, with a few screens and Claude open.</p>
 </div>
 </section>
 <section class="pstep" data-c="12">
@@ -382,19 +380,19 @@ body{font-size:16px;line-height:25px}
 <p>Around the age of 10 I started building my own websites. I also tried making video games and looked for small ways to earn money from what I made. I did not know what a software engineer was yet. I only knew I wanted to build things with computers.</p>
 </section>
 <section class="mch">
+<figure class="mf"><img src="/assets/img/story/2-23.jpg" alt="Laptop on a bed showing an early brand, with a book beside it" loading="lazy" decoding="async"><figcaption>An early idea on the laptop, with a book nearby, 2023.</figcaption></figure>
+<p class="no">2014 to today</p>
+<h2>Learning on my own</h2>
+<p>Most of what I know I learned outside a classroom. YouTube was my main teacher, for coding, cinematography, design, marketing, analytics and business. I took free courses on Udemy and Coursera, and over the years I have read around 50 to 60 books, many of them on business and decision making.</p>
+<p>I have never needed someone to tell me what to learn next. When something interests me, I want to understand how it works. That habit has stayed with me through every stage of my life.</p>
+</section>
+<section class="mch">
 <figure class="mf"><img src="/assets/img/story/2019.jpg" alt="Close-up of a green leaf with water drops" loading="lazy" decoding="async"><figcaption>A leaf after rain, 2019.</figcaption></figure>
 <figure class="mf"><img src="/assets/img/story/2022.jpg" alt="Jasim standing under tall pine trees, photographed from below" loading="lazy" decoding="async"><figcaption>Among the pines, 2022.</figcaption></figure>
 <p class="no">2017 to 2022</p>
 <h2>Always exploring</h2>
 <p>At 13 or 14 I started doing graphic design, first on my phone. From there I moved into video editing, and then into shooting my own videos and photographs. I learned Adobe Premiere Pro and DaVinci Resolve, taught myself colour grading and, for a while, called myself a cinematographer.</p>
 <p>Nature photography became a real interest. Most of this work was personal, made to learn and to see what I could do. Each of these interests left me with a skill I still use in my work today.</p>
-</section>
-<section class="mch">
-<figure class="mf"><img src="/assets/img/story/2-23.jpg" alt="Laptop on a bed showing an early brand, with a book beside it" loading="lazy" decoding="async"><figcaption>An early idea on the laptop, with a book nearby, 2023.</figcaption></figure>
-<p class="no">2014 to today</p>
-<h2>Learning on my own</h2>
-<p>Most of what I know I learned outside a classroom. YouTube was my main teacher, for coding, cinematography, design, marketing, analytics and business. I took free courses on Udemy and Coursera, and over the years I have read around 50 to 60 books, many of them on business and decision making.</p>
-<p>I have never needed someone to tell me what to learn next. When something interests me, I want to understand how it works. That habit has stayed with me through every stage of my life.</p>
 </section>
 <section class="mch">
 <figure class="mf"><img src="/assets/img/story/2021.jpg" alt="Desktop computer in a blue-lit room showing an early brand logo" loading="lazy" decoding="async"><figcaption>An early brand on my desktop, 2021.</figcaption></figure>
@@ -418,21 +416,15 @@ body{font-size:16px;line-height:25px}
 <p>I made a short film with a friend, shooting on the beaches near home and editing it ourselves. I also wrote and published pieces online for a while and got some encouraging responses.</p>
 </section>
 <section class="mch">
-<figure class="mf fit"><img src="/assets/img/story/job.jpg" alt="Email reply asking Jasim when he is available for an interview for a social media role" loading="lazy" decoding="async"><figcaption>The interview reply, November 2024.</figcaption></figure>
-<figure class="mf"><img src="/assets/img/story/2025k.jpg" alt="Office desks with computers and a screen showing a studio logo" loading="lazy" decoding="async"><figcaption>The agency office in Kochi, 2025.</figcaption></figure>
-<p class="no">2024 to 2026</p>
-<h2>Inside an agency</h2>
-<p>My working life took me into agencies. I worked in social media marketing, operations and HR, and saw how businesses work from the inside.</p>
-<p>The most important stretch was about two years at an agency in Kochi. I had followed the work of the person who started it for a long time. I came across their hiring post just as I was thinking of unfollowing them on Instagram. I applied in November 2024 and got the job.</p>
-<p>There I learned how agencies handle people, processes and client relationships. Alongside the job I built my skills in UI and UX design, SEO, paid ads, copywriting, and brand and business consulting.</p>
-</section>
-<section class="mch">
-<figure class="mf"><img src="/assets/img/story/2025.jpg" alt="Silhouette of Jasim against a dark blue evening sky" loading="lazy" decoding="async"><figcaption>Evening on a hilltop, 2025.</figcaption></figure>
-<figure class="mf"><img src="/assets/img/story/lets-watch-the-clouds.jpg" alt="A stone bench on a hilltop under a sky full of clouds" loading="lazy" decoding="async"><figcaption>Let&#x27;s watch the clouds.</figcaption></figure>
-<p class="no">2025</p>
-<h2>A change in direction</h2>
-<p>For a long time I thought I had to become exceptional at one thing. My taste kept growing faster than my ability to make what I imagined, and I became unhappy with some of my creative work. I stopped pursuing film, design and writing as careers.</p>
-<p>I realised the part I enjoyed most was spotting an opportunity, building something around it, finding customers and making it work. That uses my technical understanding, my creative eye and my sense for business together. I had been building small businesses since I was a child, and I decided to give it my full attention.</p>
+<figure class="mf"><img src="/assets/img/story/yaracorp.jpg" alt="Desktop computer at home showing the Yaracorp name on screen" loading="lazy" decoding="async"><figcaption>Yaracorp, the earlier group idea.</figcaption></figure>
+<figure class="mf"><img src="/assets/img/story/2023-cards.jpg" alt="Red Pacific Enterprises and red.dot business cards on a wooden table" loading="lazy" decoding="async"><figcaption>The first Red Pacific cards, 2023.</figcaption></figure>
+<figure class="mf"><img src="/assets/img/story/2024.jpg" alt="Laptop showing a Red Pacific Enterprises document cover" loading="lazy" decoding="async"><figcaption>A Red Pacific document, 2024.</figcaption></figure>
+<figure class="mf fit"><img src="/assets/img/story/redpacific-wordmark.jpg" alt="RedPacific wordmark in black on white" loading="lazy" decoding="async"><figcaption>The Red Pacific wordmark today.</figcaption></figure>
+<p class="no">2023 to today</p>
+<h2>Red Pacific</h2>
+<p>I came up with the name Red Pacific in 2023. At first I simply liked how it sounded. Later it took on a meaning. The Pacific is the largest ocean in the world, and a red Pacific is something that does not exist yet. I liked the idea of an imaginary thing that could grow into something very large.</p>
+<p>I have always started several ventures and brought them under one name. Yaracorp was an earlier version of this idea. Today Red Pacific Enterprises is the group over Red Dot Consultancy and scalevirtual, and its line is &quot;We build and operate businesses that benefit people and the planet.&quot;</p>
+<p>The plan is for Red Pacific to become a properly structured holding company that builds, owns and grows businesses, each with its own leadership. I want business owners, partners and investors to see it as a serious group, and I want it to keep growing beyond my own time and involvement.</p>
 </section>
 <section class="mch">
 <figure class="mf"><img src="/assets/img/story/reddot-foundations-2024.jpg" alt="Jasim and a friend at a desk holding a whiteboard with plans written on it" loading="lazy" decoding="async"><figcaption>Planning Red Dot, 2024.</figcaption></figure>
@@ -444,24 +436,22 @@ body{font-size:16px;line-height:25px}
 <p>Today Red Dot works with established businesses on consulting, software and growth, with an in-house team and a network of trusted specialists. It has worked with more than 200 clients across 6 countries. I also take on fractional leadership and consulting work with other companies.</p>
 </section>
 <section class="mch">
-<figure class="mf"><img src="/assets/img/story/2026.jpg" alt="Desk with two monitors and a laptop showing code and terminals" loading="lazy" decoding="async"><figcaption>My desk, 2026.</figcaption></figure>
-<figure class="mf"><img src="/assets/img/story/img_8849.jpg" alt="Laptops and a monitor showing workflow diagrams and messages" loading="lazy" decoding="async"><figcaption>Mapping client workflows.</figcaption></figure>
-<figure class="mf"><img src="/assets/img/story/analysis-and-trading.jpg" alt="Laptop showing a market chart in a dark room, with Red Dot Consultancy on the screens behind" loading="lazy" decoding="async"><figcaption>Analysis and markets.</figcaption></figure>
-<p class="no">2025 to today</p>
-<h2>scalevirtual and AI</h2>
-<p>In 2025 I started scalevirtual, which provides AI-native teams to other companies. My own work has moved toward systems. I map how a business handles its leads, clients and delivery, and then build software and AI automations to support it.</p>
-<p>At Red Dot we also build our own products, Redwand CRM and Redmate. Most of my days start at this desk, with a few screens and Claude open.</p>
+<figure class="mf fit"><img src="/assets/img/story/job.jpg" alt="Email reply asking Jasim when he is available for an interview for a social media role" loading="lazy" decoding="async"><figcaption>The interview reply, November 2024.</figcaption></figure>
+<figure class="mf"><img src="/assets/img/story/2025k.jpg" alt="Office desks with computers and a screen showing a studio logo" loading="lazy" decoding="async"><figcaption>The agency office in Kochi, 2025.</figcaption></figure>
+<p class="no">2024 to 2026</p>
+<h2>Inside an agency</h2>
+<p>My working life took me into agencies. I worked in social media marketing, operations and HR, and saw how businesses work from the inside.</p>
+<p>The most important stretch was about two years at an agency in Kochi. I had followed the work of the person who started it for a long time. I came across their hiring post just as I was thinking of unfollowing them on Instagram. I applied in November 2024 and got the job.</p>
+<p>There I learned how agencies handle people, processes and client relationships. Alongside the job I built my skills in UI and UX design, SEO, paid ads, copywriting, and brand and business consulting.</p>
 </section>
 <section class="mch">
-<figure class="mf"><img src="/assets/img/story/2023-cards.jpg" alt="Red Pacific Enterprises and red.dot business cards on a wooden table" loading="lazy" decoding="async"><figcaption>The first Red Pacific cards, 2023.</figcaption></figure>
-<figure class="mf"><img src="/assets/img/story/2024.jpg" alt="Laptop showing a Red Pacific Enterprises document cover" loading="lazy" decoding="async"><figcaption>A Red Pacific document, 2024.</figcaption></figure>
-<figure class="mf"><img src="/assets/img/story/yaracorp.jpg" alt="Desktop computer at home showing the Yaracorp name on screen" loading="lazy" decoding="async"><figcaption>Yaracorp, the earlier group idea.</figcaption></figure>
-<figure class="mf fit"><img src="/assets/img/story/redpacific-wordmark.jpg" alt="RedPacific wordmark in black on white" loading="lazy" decoding="async"><figcaption>The Red Pacific wordmark today.</figcaption></figure>
-<p class="no">2023 to today</p>
-<h2>Red Pacific</h2>
-<p>I came up with the name Red Pacific in 2023. At first I simply liked how it sounded. Later it took on a meaning. The Pacific is the largest ocean in the world, and a red Pacific is something that does not exist yet. I liked the idea of an imaginary thing that could grow into something very large.</p>
-<p>I have always started several ventures and brought them under one name. Yaracorp was an earlier version of this idea. Today Red Pacific Enterprises is the group over Red Dot Consultancy and scalevirtual, and its line is &quot;We build and operate businesses that benefit people and the planet.&quot;</p>
-<p>The plan is for Red Pacific to become a properly structured holding company that builds, owns and grows businesses, each with its own leadership. I want business owners, partners and investors to see it as a serious group, and I want it to keep growing beyond my own time and involvement.</p>
+<figure class="mf fit"><img src="/assets/img/story/aj0_0042.jpg" alt="Black and white side portrait of Jasim Mohammed in a hoodie" loading="lazy" decoding="async"><figcaption>Photoshoot, March 2025.</figcaption></figure>
+<figure class="mf"><img src="/assets/img/story/2025.jpg" alt="Silhouette of Jasim against a dark blue evening sky" loading="lazy" decoding="async"><figcaption>Evening on a hilltop, 2025.</figcaption></figure>
+<figure class="mf"><img src="/assets/img/story/lets-watch-the-clouds.jpg" alt="A stone bench on a hilltop under a sky full of clouds" loading="lazy" decoding="async"><figcaption>Let&#x27;s watch the clouds.</figcaption></figure>
+<p class="no">2025</p>
+<h2>A change in direction</h2>
+<p>For a long time I thought I had to become exceptional at one thing. My taste kept growing faster than my ability to make what I imagined, and I became unhappy with some of my creative work. I stopped pursuing film, design and writing as careers.</p>
+<p>I realised the part I enjoyed most was spotting an opportunity, building something around it, finding customers and making it work. That uses my technical understanding, my creative eye and my sense for business together. I had been building small businesses since I was a child, and I decided to give it my full attention.</p>
 </section>
 <section class="mch">
 <figure class="mf"><img src="/assets/img/story/img_1437.jpg" alt="Jasim sitting among trees with a lake and hills behind him" loading="lazy" decoding="async"><figcaption>By the lake.</figcaption></figure>
@@ -473,7 +463,15 @@ body{font-size:16px;line-height:25px}
 <p>I want that freedom for time with family, travel, good food, films and books. I travel when I can, often by road to the hills, lakes and beaches around me, and I plan to write about these places on this site. In the long term I want to build something valuable for my family that keeps growing over generations.</p>
 </section>
 <section class="mch">
-<figure class="mf fit"><img src="/assets/img/story/aj0_0042.jpg" alt="Black and white side portrait of Jasim Mohammed in a hoodie" loading="lazy" decoding="async"><figcaption>Portrait.</figcaption></figure>
+<figure class="mf"><img src="/assets/img/story/img_8849.jpg" alt="Laptops and a monitor showing workflow diagrams and messages" loading="lazy" decoding="async"><figcaption>Mapping client workflows.</figcaption></figure>
+<figure class="mf"><img src="/assets/img/story/analysis-and-trading.jpg" alt="Laptop showing a market chart in a dark room, with Red Dot Consultancy on the screens behind" loading="lazy" decoding="async"><figcaption>Analysis and markets.</figcaption></figure>
+<figure class="mf"><img src="/assets/img/story/2026.jpg" alt="Desk with two monitors and a laptop showing code and terminals" loading="lazy" decoding="async"><figcaption>My desk, 2026.</figcaption></figure>
+<p class="no">2025 to today</p>
+<h2>scalevirtual and AI</h2>
+<p>In 2025 I started scalevirtual, which provides AI-native teams to other companies. My own work has moved toward systems. I map how a business handles its leads, clients and delivery, and then build software and AI automations to support it.</p>
+<p>At Red Dot we also build our own products, Redwand CRM and Redmate. Most of my days start at this desk, with a few screens and Claude open.</p>
+</section>
+<section class="mch">
 <p class="no">Today</p>
 <h2>Still learning</h2>
 <p>I still see myself as someone who is learning. Some of my interests became work, some stayed as experiments and some I keep for myself. I would like to play guitar more often again.</p>
@@ -483,7 +481,7 @@ body{font-size:16px;line-height:25px}
 </div>
 <script>
 (function(){
-var DK=[[0,"0"],[1,"1"],[2,"1"],[3,"2"],[4,"2"],[5,"3"],[6,"4"],[7,"4"],[8,"5"],[9,"5"],[10,"5"],[11,"5"],[12,"5"],[13,"5"],[14,"6"],[15,"6"],[16,"7"],[17,"7"],[18,"8"],[19,"8"],[20,"8"],[21,"9"],[22,"9"],[23,"9"],[24,"10"],[25,"10"],[26,"10"],[27,"10"],[28,"11"],[29,"11"],[30,"11"],[31,"12"]],PH=[[0,"0"],[1,"1.0"],[2,"1.1"],[2,"1.2"],[3,"2.0"],[4,"2.1"],[5,"3.0"],[5,"3.1"],[6,"4.0"],[7,"4.1"],[7,"4.2"],[8,"5.0"],[9,"5.1"],[10,"5.1"],[11,"5.1"],[12,"5.1"],[13,"5.1"],[14,"6.0"],[15,"6.1"],[15,"6.2"],[16,"7.0"],[17,"7.1"],[18,"8.0"],[19,"8.1"],[20,"8.1"],[21,"9.0"],[22,"9.1"],[23,"9.1"],[24,"10.0"],[25,"10.1"],[26,"10.2"],[27,"10.2"],[28,"11.0"],[29,"11.1"],[30,"11.1"],[31,"12.0"],[31,"12.1"],[31,"12.2"]],
+var DK=[[0,"0"],[1,"1"],[2,"1"],[3,"2"],[4,"3"],[5,"3"],[6,"4"],[7,"4"],[8,"5"],[9,"5"],[10,"5"],[11,"5"],[12,"5"],[13,"5"],[14,"6"],[15,"6"],[16,"6"],[17,"6"],[18,"7"],[19,"7"],[20,"7"],[21,"8"],[22,"8"],[23,"9"],[24,"9"],[25,"9"],[26,"10"],[27,"10"],[28,"10"],[29,"11"],[30,"11"],[31,"11"],[31,"12"]],PH=[[0,"0"],[1,"1.0"],[2,"1.1"],[2,"1.2"],[3,"2.0"],[3,"2.1"],[4,"3.0"],[5,"3.1"],[6,"4.0"],[7,"4.1"],[7,"4.2"],[8,"5.0"],[9,"5.1"],[10,"5.1"],[11,"5.1"],[12,"5.1"],[13,"5.1"],[14,"6.0"],[15,"6.1"],[16,"6.2"],[17,"6.2"],[18,"7.0"],[19,"7.1"],[20,"7.1"],[21,"8.0"],[22,"8.1"],[22,"8.2"],[23,"9.0"],[24,"9.1"],[25,"9.1"],[26,"10.0"],[27,"10.1"],[28,"10.1"],[29,"11.0"],[30,"11.1"],[31,"11.1"],[31,"12.0"],[31,"12.1"],[31,"12.2"]],
  root=document.documentElement,story=document.getElementById('story'),ci=document.getElementById('ci'),
  slides=[].slice.call(story.querySelectorAll('.im')),texts=[].slice.call(story.querySelectorAll('[data-t]')),bar=story.querySelector('.bar'),drag=false,pchs=[].slice.call(story.querySelectorAll('.pstep')),busy=false,
  wide=matchMedia('(min-width:901px)'),T=null,N=0,cur=-1,shown=null,lockUntil=0,lastWheel=0,prevAbs=0,armed=false,ty=0,fired=false,KEY='jm-story';
@@ -513,7 +511,7 @@ function fit(){if(wide.matches){story.style.removeProperty('--rh');return}
 function layout(){var im=T&&cur>=0?T[cur][0]:0;T=wide.matches?DK:PH;N=T.length;fit();jump(im)}
 /* tapping the name deep in the story deals every photo back, slow-fast-slow, to the portrait */
 function rewind(){var from=cur;if(from<=0||busy)return;busy=true;lockUntil=Infinity;story.classList.add('rw');
- set(from-1);from=cur;var D=Math.min(2200,450+from*55),t0=performance.now();
+ set(from-1);from=cur;var D=Math.min(950,280+from*20),t0=performance.now();
  requestAnimationFrame(function f(now){var x=Math.min(1,(now-t0)/D),e=x<.5?2*x*x:1-Math.pow(-2*x+2,2)/2;set(Math.round(from*(1-e)));
   if(x<1)requestAnimationFrame(f);else{story.classList.remove('rw');busy=false;lockUntil=0}})}
 story.querySelector('.hd .id').addEventListener('click',function(e){if(cur>0){e.preventDefault();rewind()}});
@@ -525,7 +523,7 @@ function tick(){try{if(navigator.vibrate)navigator.vibrate(6);else hp.click()}ca
 function scrubTo(x){var r=bar.getBoundingClientRect(),f=Math.max(0,Math.min(1,(x-r.left)/r.width));set(Math.round(f*(N-1)))}
 bar.addEventListener('pointerdown',function(e){if(busy||e.button>0)return;e.preventDefault();drag=true;story.classList.add('scrub');tick();
  try{bar.setPointerCapture(e.pointerId)}catch(_){}scrubTo(e.clientX)});
-bar.addEventListener('pointermove',function(e){if(drag)scrubTo(e.clientX)});
+var sx=0,sq=false;bar.addEventListener('pointermove',function(e){if(!drag)return;sx=e.clientX;if(!sq){sq=true;requestAnimationFrame(function(){sq=false;if(drag)scrubTo(sx)})}});
 function endDrag(){if(!drag)return;drag=false;story.classList.remove('scrub');lockUntil=Date.now()+250}
 bar.addEventListener('pointerup',endDrag);bar.addEventListener('pointercancel',endDrag);bar.addEventListener('lostpointercapture',endDrag);
 function go(d){var t=Math.max(0,Math.min(N-1,cur+d));if(t===cur)return;lockUntil=Date.now()+450;set(t)}
