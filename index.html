@@ -39,7 +39,7 @@ main{padding-top:52px}
 .locked,.locked body{height:100%;overflow:hidden;overscroll-behavior:none}
 .still .im,.still .step,.still .pstep{transition:none!important}
 .pstep{display:none}
-.scene{position:relative;height:100%;touch-action:none;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(440px,1fr);overflow:hidden}
+.scene{position:relative;height:100%;touch-action:none;display:grid;grid-template-columns:min(46vw,640px) 1fr;overflow:hidden}
 .imgs{position:relative;margin:0;overflow:hidden;background:#000}
 .im{position:absolute;inset:0;margin:0;background:#000;transform:translateY(100%);transition:transform .7s cubic-bezier(.6,0,.2,1);backface-visibility:hidden}
 .im.on,.im.past{transform:none}
@@ -66,7 +66,6 @@ main{padding-top:52px}
 .rw .bar i{transition:none}
 .mstory{display:none}
 @media (max-height:780px){.step[data-c]:not([data-c="0"]) p:not(.no){font-size:15px;line-height:23px;margin-bottom:10px}.step h2{font-size:23px;line-height:30px;margin-bottom:12px}.side{padding-top:40px;padding-bottom:32px}}
-@media (min-width:901px) and (max-width:1180px){.scene{grid-template-columns:1fr 1fr}.side{padding-left:40px;padding-right:40px}}
 @media (prefers-reduced-motion:reduce){.im,.step,.step.on,.pstep,.pstep.on{transition:none}}
 p{margin:0 0 16px}
 .soon{color:#8f8f8f;font-size:15px;line-height:22px}
