@@ -9,7 +9,7 @@ A single white page. No framework, no build step.
 
 ```
 /
-├── index.html                       Name, short intro, YouTube link, Writings link
+├── index.html                       Name, large hero portrait, short intro, YouTube link, Writings link
 ├── writings/index.html             Writings page (placeholder: "See you soon.", noindex)
 ├── lists/
 │   ├── index.html                   Lists index — links to Movies, Books, Places
@@ -17,7 +17,8 @@ A single white page. No framework, no build step.
 │   ├── books.html                   Empty placeholder (noindex)
 │   └── places.html                  Empty placeholder (noindex)
 ├── assets/
-│   └── fonts/inter.woff2            Inter (SIL Open Font License), weights 400–600, Latin subset
+│   ├── fonts/inter.woff2            Inter (SIL Open Font License), weights 400–600, Latin subset
+│   └── img/jasim-mohammed-portrait.jpg   Home page hero portrait
 ├── robots.txt
 ├── sitemap.xml
 └── vercel.json                      Clean URLs, legacy redirects, cache + security headers
