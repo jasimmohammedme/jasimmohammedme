@@ -78,10 +78,17 @@ list_html = head("Writings | Jasim Mohammed",
 <style>
 {FONT}
 @view-transition{{navigation:auto}}
-::view-transition-old(root){{animation:none;opacity:1}}
-::view-transition-new(root){{animation:vtup .42s cubic-bezier(.6,0,.2,1);z-index:1}}
+::view-transition-group(root),::view-transition-old(root),::view-transition-new(root){{animation:none}}
+::view-transition-image-pair(photo){{isolation:auto}}
+::view-transition-old(photo){{animation:none;opacity:1}}
+::view-transition-new(photo){{animation:vtup .42s cubic-bezier(.6,0,.2,1)}}
+::view-transition-group(photo),::view-transition-group(side){{animation-duration:.42s}}
+::view-transition-old(side){{animation:vtout .16s ease forwards}}
+::view-transition-new(side){{animation:vtin .3s ease .13s backwards}}
 @keyframes vtup{{from{{transform:translateY(100%)}}}}
-@media (prefers-reduced-motion:reduce){{::view-transition-new(root){{animation:none}}}}
+@keyframes vtout{{to{{opacity:0}}}}
+@keyframes vtin{{from{{opacity:0}}}}
+@media (prefers-reduced-motion:reduce){{::view-transition-new(photo),::view-transition-old(side),::view-transition-new(side){{animation:none}}}}
 *{{box-sizing:border-box}}
 html{{-webkit-text-size-adjust:100%;height:100%;overflow:hidden}}
 body{{margin:0;height:100%;overflow:hidden;overscroll-behavior:none;background:#000000;color:#ededed;font:18px/28px Inter,sans-serif;-webkit-font-smoothing:antialiased}}
@@ -89,11 +96,11 @@ body{{margin:0;height:100%;overflow:hidden;overscroll-behavior:none;background:#
 a{{color:inherit}}
 .story{{position:relative;height:100vh;height:100svh;overflow:hidden}}
 .scene{{position:relative;height:100%;display:grid;grid-template-columns:minmax(0,min(calc(min(46vw,640px) + 128px),calc(100vw - 460px))) minmax(0,1fr);overflow:hidden}}
-.imgs{{position:relative;margin:0;overflow:hidden;background:#000}}
-.im{{position:absolute;inset:0;margin:0;background:#000;transform:translateY(100%);transition:transform .42s cubic-bezier(.6,0,.2,1);backface-visibility:hidden}}
+.imgs{{position:relative;margin:0;overflow:hidden;background:#000;view-transition-name:photo}}
+.im{{position:absolute;inset:0;margin:0;background:#000;transform:translateY(100%);transition:transform .42s linear;backface-visibility:hidden}}
 .im.on{{transform:none}}
 .im img{{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 30%}}
-.side{{display:flex;flex-direction:column;min-width:0;padding:56px 64px 48px}}
+.side{{display:flex;flex-direction:column;min-width:0;padding:56px 64px 48px;view-transition-name:side}}
 .hd{{display:flex;align-items:center;justify-content:space-between;gap:20px;flex:0 0 auto}}
 .id{{display:flex;align-items:center;gap:26px;flex:0 1 auto;min-width:0;text-decoration:none;color:inherit}}
 .id b{{font-size:32px;line-height:38px;font-weight:600;color:#fff;letter-spacing:-.01em}}
@@ -177,10 +184,17 @@ for p in POSTS:
 <style>
 {FONT}
 @view-transition{{navigation:auto}}
-::view-transition-old(root){{animation:none;opacity:1}}
-::view-transition-new(root){{animation:vtup .42s cubic-bezier(.6,0,.2,1);z-index:1}}
+::view-transition-group(root),::view-transition-old(root),::view-transition-new(root){{animation:none}}
+::view-transition-image-pair(photo){{isolation:auto}}
+::view-transition-old(photo){{animation:none;opacity:1}}
+::view-transition-new(photo){{animation:vtup .42s cubic-bezier(.6,0,.2,1)}}
+::view-transition-group(photo),::view-transition-group(side){{animation-duration:.42s}}
+::view-transition-old(side){{animation:vtout .16s ease forwards}}
+::view-transition-new(side){{animation:vtin .3s ease .13s backwards}}
 @keyframes vtup{{from{{transform:translateY(100%)}}}}
-@media (prefers-reduced-motion:reduce){{::view-transition-new(root){{animation:none}}}}
+@keyframes vtout{{to{{opacity:0}}}}
+@keyframes vtin{{from{{opacity:0}}}}
+@media (prefers-reduced-motion:reduce){{::view-transition-new(photo),::view-transition-old(side),::view-transition-new(side){{animation:none}}}}
 *{{box-sizing:border-box}}
 html{{-webkit-text-size-adjust:100%}}
 body{{margin:0;background:#000000;color:#cfcfcf;font:18px/31px Inter,sans-serif;-webkit-font-smoothing:antialiased}}

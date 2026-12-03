@@ -24,10 +24,17 @@
 <style>
 @font-face{font-family:Inter;font-style:normal;font-weight:400 600;font-display:swap;src:url(/assets/fonts/inter.woff2) format('woff2')}
 @view-transition{navigation:auto}
-::view-transition-old(root){animation:none;opacity:1}
-::view-transition-new(root){animation:vtup .42s cubic-bezier(.6,0,.2,1);z-index:1}
+::view-transition-group(root),::view-transition-old(root),::view-transition-new(root){animation:none}
+::view-transition-image-pair(photo){isolation:auto}
+::view-transition-old(photo){animation:none;opacity:1}
+::view-transition-new(photo){animation:vtup .42s cubic-bezier(.6,0,.2,1)}
+::view-transition-group(photo),::view-transition-group(side){animation-duration:.42s}
+::view-transition-old(side){animation:vtout .16s ease forwards}
+::view-transition-new(side){animation:vtin .3s ease .13s backwards}
 @keyframes vtup{from{transform:translateY(100%)}}
-@media (prefers-reduced-motion:reduce){::view-transition-new(root){animation:none}}
+@keyframes vtout{to{opacity:0}}
+@keyframes vtin{from{opacity:0}}
+@media (prefers-reduced-motion:reduce){::view-transition-new(photo),::view-transition-old(side),::view-transition-new(side){animation:none}}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:#000000;color:#cfcfcf;font:18px/31px Inter,sans-serif;-webkit-font-smoothing:antialiased}

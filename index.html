@@ -23,10 +23,17 @@
 <style>
 @font-face{font-family:Inter;font-style:normal;font-weight:400 600;font-display:swap;src:url(/assets/fonts/inter.woff2) format('woff2')}
 @view-transition{navigation:auto}
-::view-transition-old(root){animation:none;opacity:1}
-::view-transition-new(root){animation:vtup .42s cubic-bezier(.6,0,.2,1);z-index:1}
+::view-transition-group(root),::view-transition-old(root),::view-transition-new(root){animation:none}
+::view-transition-image-pair(photo){isolation:auto}
+::view-transition-old(photo){animation:none;opacity:1}
+::view-transition-new(photo){animation:vtup .42s cubic-bezier(.6,0,.2,1)}
+::view-transition-group(photo),::view-transition-group(side){animation-duration:.42s}
+::view-transition-old(side){animation:vtout .16s ease forwards}
+::view-transition-new(side){animation:vtin .3s ease .13s backwards}
 @keyframes vtup{from{transform:translateY(100%)}}
-@media (prefers-reduced-motion:reduce){::view-transition-new(root){animation:none}}
+@keyframes vtout{to{opacity:0}}
+@keyframes vtin{from{opacity:0}}
+@media (prefers-reduced-motion:reduce){::view-transition-new(photo),::view-transition-old(side),::view-transition-new(side){animation:none}}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:#000000;color:#ededed;font:18px/28px Inter,sans-serif;-webkit-font-smoothing:antialiased}
@@ -45,13 +52,13 @@ main{padding-top:52px}
 .locked,.locked body{height:100%;overflow:hidden;overscroll-behavior:none}
 .still .im,.still .step,.still .pstep{transition:none!important}
 .scene{position:relative;height:100%;touch-action:none;display:grid;grid-template-columns:minmax(0,min(calc(min(46vw,640px) + 128px),calc(100vw - 460px))) minmax(0,1fr);overflow:hidden}
-.imgs{position:relative;margin:0;overflow:hidden;background:#000}
+.imgs{position:relative;margin:0;overflow:hidden;background:#000;view-transition-name:photo}
 .im{position:absolute;inset:0;margin:0;background:#000;transform:translateY(100%);transition:transform .7s cubic-bezier(.6,0,.2,1);backface-visibility:hidden}
 .im.on,.im.past{transform:none}
 .im img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 30%}
 .im.fit{background:#fff}.im.fit img{object-fit:contain;padding:9%}
 .im:first-child img{object-position:50% 22%}
-.side{display:flex;flex-direction:column;min-width:0;padding:56px 64px 48px}
+.side{display:flex;flex-direction:column;min-width:0;padding:56px 64px 48px;view-transition-name:side}
 .side .hd{max-width:none;margin:0;padding:0}
 .steps{position:relative;flex:1}
 .step,.pstep{position:absolute;left:0;right:0;bottom:0;max-width:500px;opacity:0;visibility:hidden;transition:opacity .25s ease,visibility 0s linear .25s}
@@ -102,6 +109,8 @@ body{font-size:16px;line-height:25px}
 .step,.pstep{top:0;bottom:auto}
 .pstep .pp{align-items:start}
 .steps{margin-top:16px}
+.im{transition-timing-function:linear}
+.scrub .im{transition-timing-function:linear}
 .pstep h2,.step h2{font-size:21px;line-height:28px;margin-bottom:12px}
 .pstep .pp p{font-size:15px;line-height:22px;margin-bottom:8px}
 .step[data-c="0"] p{font-size:15px;line-height:23px;margin-bottom:12px}
@@ -180,45 +189,50 @@ body{font-size:16px;line-height:25px}
 <section class="pstep" data-c="2">
 <p class="no">2019</p>
 <div class="pp">
-<div class="pg" data-p="0"><p>I got my first phone, let go of my ambition to become a software engineer, and decided I wanted to be a photographer instead.</p></div>
+<div class="pg" data-p="0"><p>I got my first phone, let go of my ambition to become a software engineer, and decided to be a photographer instead.</p></div>
 </div>
 </section>
 <section class="pstep" data-c="3">
 <p class="no">2020 — 2022</p>
 <div class="pp">
-<div class="pg" data-p="0"><p>Graphic design came next, and it grew into my first real venture: a social media agency that made a little money running brand promotions.</p></div>
-<div class="pg" data-p="1"><p>It shut down, because I had no idea how to keep a business running. I tried a few more around the same time, printing and reselling among them, and they went the same way.</p></div>
-<div class="pg" data-p="2"><p>Music came back in the middle of all this. I had played on a tablet as a child, so I bought a guitar, started a band in college and played lead.</p></div>
+<div class="pg" data-p="0"><p>Then I started doing graphic design, and it led to starting my social media agency, which made a little money during that time.</p></div>
+<div class="pg" data-p="1"><p>It shut down, because I had no idea how to keep a business running. I tried a few more afterwards, reselling books and printing among them, which also stopped soon.</p></div>
 </div>
 </section>
 <section class="pstep" data-c="4">
-<p class="no">2023 — 2024</p>
+<p class="no">2022 — 2023</p>
 <div class="pp">
-<div class="pg" data-p="0"><p>I co-founded another agency with a friend, Advea, and the creative side still had a hold on me, so I tried making a short film too, shot on the beaches near home and edited ourselves.</p></div>
+<div class="pg" data-p="0"><p>Music came back in the middle of this. I started playing piano on my tablet, later bought a guitar, learned it, started a band in college and played as a lead.</p></div>
 </div>
 </section>
 <section class="pstep" data-c="5">
-<p class="no">Late 2024</p>
+<p class="no">2023 — 2024</p>
 <div class="pp">
-<div class="pg" data-p="0"><p>By the end of the year nothing was working. But I had learned how an agency should be run, so I started one more time, properly, and that became Red Dot. I was working with other agencies through the same period too, serving international clients remotely.</p></div>
+<div class="pg" data-p="0"><p>I went into the agency space again, co-founding a marketing agency with a friend.</p><p>I tried making short films as well during this period.</p></div>
 </div>
 </section>
 <section class="pstep" data-c="6">
-<p class="no">2025</p>
+<p class="no">Late 2024</p>
 <div class="pp">
-<div class="pg" data-p="0"><p>I also joined another agency and worked on site there, managing operations, HR and client success.</p></div>
+<div class="pg" data-p="0"><p>Eventually I stopped all the film, music and the rest, and started my own agency, Red Dot, which I ran as a marketing agency. I was also working with other agencies in the same period, serving international clientele.</p></div>
 </div>
 </section>
 <section class="pstep" data-c="7">
-<p class="no">2026</p>
+<p class="no">Late 2025</p>
 <div class="pp">
-<div class="pg" data-p="0"><p>I stopped everything else and put my focus on Red Dot, shifting it from marketing into consulting, IT and AI. Alongside it I kicked off scalevirtual, providing AI-enabled human operations for agencies around the world.</p></div>
+<div class="pg" data-p="0"><p>Bored of remote work, I joined another agency as onsite ops and HR at the same time. I was juggling between all of that agency&#x27;s work and my own agency&#x27;s work at once.</p></div>
 </div>
 </section>
 <section class="pstep" data-c="8">
+<p class="no">2026</p>
+<div class="pp">
+<div class="pg" data-p="0"><p>I stopped everything else, and put my entire focus on Red Dot, shifting it from marketing into consulting, IT and AI.</p><p>Alongside it I started scalevirtual, providing AI-enabled human ops for agencies around the world.</p></div>
+</div>
+</section>
+<section class="pstep" data-c="9">
 <p class="no">Today</p>
 <div class="pp">
-<div class="pg" data-p="0"><p>Everything now runs under one name: Red Pacific Enterprises. The world is moving faster than most companies can answer. We build the ones that can.</p><p>If you're building something, or want to, write to <a href="mailto:contact@redpacificenterprises.com">contact@redpacificenterprises.com</a>.</p></div>
+<div class="pg" data-p="0"><p>Everything now operates under Red Pacific Enterprises. The world is moving faster than most companies can answer. We build the ones that can.</p><p>If you're building something, or want to, write to <a href="mailto:contact@redpacificenterprises.com">contact@redpacificenterprises.com</a>.</p></div>
 </div>
 </section>
 </main>
@@ -235,47 +249,52 @@ body{font-size:16px;line-height:25px}
 <section class="mch">
 <figure class="mf"><img src="/assets/img/story/leaf-2019.webp" alt="Close-up of a green leaf with water drops" loading="lazy" decoding="async"></figure>
 <p class="no">2019</p>
-<p>I got my first phone, let go of my ambition to become a software engineer, and decided I wanted to be a photographer instead.</p>
+<p>I got my first phone, let go of my ambition to become a software engineer, and decided to be a photographer instead.</p>
 </section>
 <section class="mch">
 <figure class="mf"><img src="/assets/img/story/nedd-2020.webp" alt="Desktop computer in a blue-lit room showing an early brand logo" loading="lazy" decoding="async"></figure>
 <figure class="mf"><img src="/assets/img/story/agency-2020.webp" alt="Someone with headphones working at a monitor and phone in a blue-lit room" loading="lazy" decoding="async"></figure>
-<figure class="mf"><img src="/assets/img/story/stage-2022.webp" alt="Jasim Mohammed playing guitar on stage with his college band" loading="lazy" decoding="async"></figure>
 <p class="no">2020 — 2022</p>
-<p>Graphic design came next, and it grew into my first real venture: a social media agency that made a little money running brand promotions.</p>
-<p>It shut down, because I had no idea how to keep a business running. I tried a few more around the same time, printing and reselling among them, and they went the same way.</p>
-<p>Music came back in the middle of all this. I had played on a tablet as a child, so I bought a guitar, started a band in college and played lead.</p>
+<p>Then I started doing graphic design, and it led to starting my social media agency, which made a little money during that time.</p>
+<p>It shut down, because I had no idea how to keep a business running. I tried a few more afterwards, reselling books and printing among them, which also stopped soon.</p>
+</section>
+<section class="mch">
+<figure class="mf"><img src="/assets/img/story/stage-2022.webp" alt="Jasim Mohammed playing guitar on stage with his college band" loading="lazy" decoding="async"></figure>
+<p class="no">2022 — 2023</p>
+<p>Music came back in the middle of this. I started playing piano on my tablet, later bought a guitar, learned it, started a band in college and played as a lead.</p>
 </section>
 <section class="mch">
 <figure class="mf"><img src="/assets/img/story/shortfilm-2024.webp" alt="Jasim Mohammed with a camera crew on a beach during a short film shoot" loading="lazy" decoding="async"></figure>
 <p class="no">2023 — 2024</p>
-<p>I co-founded another agency with a friend, Advea, and the creative side still had a hold on me, so I tried making a short film too, shot on the beaches near home and edited ourselves.</p>
+<p>I went into the agency space again, co-founding a marketing agency with a friend.</p>
+<p>I tried making short films as well during this period.</p>
 </section>
 <section class="mch">
 <figure class="mf"><img src="/assets/img/story/reddot-brand-2024.webp" alt="Laptop screen showing the red.dot brand colours" loading="lazy" decoding="async"></figure>
 <p class="no">Late 2024</p>
-<p>By the end of the year nothing was working. But I had learned how an agency should be run, so I started one more time, properly, and that became Red Dot. I was working with other agencies through the same period too, serving international clients remotely.</p>
+<p>Eventually I stopped all the film, music and the rest, and started my own agency, Red Dot, which I ran as a marketing agency. I was also working with other agencies in the same period, serving international clientele.</p>
 </section>
 <section class="mch">
 <figure class="mf"><img src="/assets/img/story/office-2025.webp" alt="Office desks with computers and a screen showing a studio logo" loading="lazy" decoding="async"></figure>
-<p class="no">2025</p>
-<p>I also joined another agency and worked on site there, managing operations, HR and client success.</p>
+<p class="no">Late 2025</p>
+<p>Bored of remote work, I joined another agency as onsite ops and HR at the same time. I was juggling between all of that agency&#x27;s work and my own agency&#x27;s work at once.</p>
 </section>
 <section class="mch">
 <figure class="mf"><img src="/assets/img/story/work-2026.webp" alt="Laptops and a monitor showing workflow diagrams and messages" loading="lazy" decoding="async"></figure>
 <p class="no">2026</p>
-<p>I stopped everything else and put my focus on Red Dot, shifting it from marketing into consulting, IT and AI. Alongside it I kicked off scalevirtual, providing AI-enabled human operations for agencies around the world.</p>
+<p>I stopped everything else, and put my entire focus on Red Dot, shifting it from marketing into consulting, IT and AI.</p>
+<p>Alongside it I started scalevirtual, providing AI-enabled human ops for agencies around the world.</p>
 </section>
 <section class="mch">
 <figure class="mf"><img src="/assets/img/story/redpacific.webp" alt="Red Pacific Enterprises logo" loading="lazy" decoding="async"></figure>
 <p class="no">Today</p>
-<p>Everything now runs under one name: Red Pacific Enterprises. The world is moving faster than most companies can answer. We build the ones that can.</p>
+<p>Everything now operates under Red Pacific Enterprises. The world is moving faster than most companies can answer. We build the ones that can.</p>
 <p>If you're building something, or want to, write to <a href="mailto:contact@redpacificenterprises.com">contact@redpacificenterprises.com</a>.</p>
 </section>
 </div>
 <script>
 (function(){
-var DK=[[0,"0"],[1,"1.0"],[2,"2.0"],[3,"3.0"],[4,"3.1"],[5,"3.2"],[6,"4.0"],[7,"5.0"],[8,"6.0"],[9,"7.0"],[10,"8.0"]],PH=[[0,"0"],[1,"1.0"],[2,"2.0"],[3,"3.0"],[4,"3.1"],[5,"3.2"],[6,"4.0"],[7,"5.0"],[8,"6.0"],[9,"7.0"],[10,"8.0"]],
+var DK=[[0,"0"],[1,"1.0"],[2,"2.0"],[3,"3.0"],[4,"3.1"],[5,"4.0"],[6,"5.0"],[7,"6.0"],[8,"7.0"],[9,"8.0"],[10,"9.0"]],PH=[[0,"0"],[1,"1.0"],[2,"2.0"],[3,"3.0"],[4,"3.1"],[5,"4.0"],[6,"5.0"],[7,"6.0"],[8,"7.0"],[9,"8.0"],[10,"9.0"]],
  root=document.documentElement,story=document.getElementById('story'),ci=document.getElementById('ci'),
  slides=[].slice.call(story.querySelectorAll('.im')),texts=[].slice.call(story.querySelectorAll('[data-t]')),bar=story.querySelector('.bar'),drag=false,pchs=[].slice.call(story.querySelectorAll('.pstep')),busy=false,
  wide=matchMedia('(min-width:901px)'),T=null,N=0,cur=-1,shown=null,lockUntil=0,lastWheel=0,prevAbs=0,armed=false,ty=0,fired=false,KEY='jm-story';
