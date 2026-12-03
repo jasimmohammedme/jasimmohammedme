@@ -73,7 +73,7 @@ items = "\n".join(
 list_html = head("Writings | Jasim Mohammed",
   "Writings by Jasim Mohammed on building and running businesses.",
   "https://jasimmohammed.co/writings", '\n<meta property="og:type" content="website">',
-  '\n<link rel="preload" href="/assets/img/writings-800.webp" as="image" type="image/webp" imagesrcset="/assets/img/writings-800.webp 800w, /assets/img/writings-1600.webp 1600w" imagesizes="(max-width:900px) 100vw, 56vw" fetchpriority="high">') + f"""
+  '\n<link rel="preload" href="/assets/img/writings-800.webp" as="image" type="image/webp" imagesrcset="/assets/img/writings-800.webp 800w, /assets/img/writings-1200.webp 1200w, /assets/img/writings-1600.webp 1600w" imagesizes="(max-width:900px) 100vw, 56vw" fetchpriority="high">') + f"""
 <style>
 {FONT}
 *{{box-sizing:border-box}}
@@ -114,7 +114,7 @@ main{{display:block;padding-top:26px}}
 </head>
 <body>
 <div class="scene">
-<figure class="ph"><img src="/assets/img/writings-1600.webp" srcset="/assets/img/writings-800.webp 800w, /assets/img/writings-1600.webp 1600w" sizes="(max-width:900px) 100vw, 56vw" alt="Jasim Mohammed in silhouette on a hilltop at dusk" width="1600" height="2133" fetchpriority="high"></figure>
+<figure class="ph"><img src="/assets/img/writings-1600.webp" srcset="/assets/img/writings-800.webp 800w, /assets/img/writings-1200.webp 1200w, /assets/img/writings-1600.webp 1600w" sizes="(max-width:900px) 100vw, 56vw" alt="Jasim Mohammed in silhouette on a hilltop at dusk" width="1600" height="2133" fetchpriority="high"></figure>
 <div class="side">
 <header class="hd">
 <a class="id" href="/"><b>Jasim Mohammed</b></a>

@@ -286,7 +286,7 @@ function set(s){if(s===cur)return;cur=s;var im=T[s][0],t=T[s][1];
   pchs.forEach(function(el){var on=el.getAttribute('data-c')===pc[0];el.classList.toggle('on',on);
    if(on)[].forEach.call(el.querySelectorAll('.pp .pg'),function(q){q.classList.toggle('on',q.getAttribute('data-p')===pc[1])})})}
  var f=N>1?s/(N-1):0;ci.style.transform='scaleX('+f+')';if(drag)tick();bar.setAttribute('aria-valuenow',Math.round(f*100));
- for(var k=im-1;k<=im+4;k++)load(k);
+ for(var k=im-1;k<=im+2;k++)load(k);
  try{sessionStorage.setItem(KEY,String(im))}catch(e){}}
 /* jump without animation (first paint, back button, switching phone/desktop layout) */
 function jump(im){var s=0;for(var i=0;i<T.length;i++)if(T[i][0]<=im)s=i;else break;
