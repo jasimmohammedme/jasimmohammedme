@@ -32,8 +32,7 @@ POSTS = [
          ("h","4. Never stop networking"),
          ("p","Connecting with new people leads directly to more sales. Most of your sales in the early days will come from people you already know: friends, colleagues, people you have worked with. Show up well, be social, and guard your reputation, so that people want to make deals with you.")]),
 ]
-ICON = ("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23000'/%3E"
-        "%3Ctext x='16' y='16' font-family='Helvetica,Arial,sans-serif' font-size='15' font-weight='600' fill='%23fff' text-anchor='middle' dominant-baseline='central' letter-spacing='-.5'%3EJM%3C/text%3E%3C/svg%3E")
+ICON = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='104' fill='%230a0a0a'/%3E%3Cpath fill='%23fff' d='M125.5 378.8Q64.9 378.8 53.5 316.1L85.2 310.8Q88.3 330.5 98.9 341.5Q109.6 352.5 125.7 352.5Q143.3 352.5 153.5 340.4Q163.7 328.3 163.7 304.9V163H117.7V136.6H195.9V304.2Q195.9 339 177.1 358.9Q158.3 378.8 125.5 378.8ZM429.3 375.4V216.1Q429.3 189.6 430.9 165.2Q422.6 195.6 416 212.7L354.2 375.4H331.5L269 212.7L259.5 183.9L253.9 165.2L254.4 184L255.1 216.1V375.4H226.3V136.6H268.8L332.4 302.2Q335.8 312.2 338.9 323.6Q342 335.1 343.1 340.2Q344.4 333.4 348.7 319.6Q353.1 305.8 354.6 302.2L417 136.6H458.5V375.4Z'/%3E%3C/svg%3E"
 FONT = "@font-face{font-family:Inter;font-style:normal;font-weight:400 600;font-display:swap;src:url(/assets/fonts/inter.woff2) format('woff2')}"
 NAV = """nav{display:flex;align-items:center;gap:22px}
 nav a{color:#fff;text-decoration:underline;text-decoration-color:#4a4a4a;text-underline-offset:5px;font-size:16px;white-space:nowrap;transition:color .18s ease,text-decoration-color .18s ease}
@@ -57,7 +56,9 @@ def head(title, desc, url, extra_og="", preload=""):
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="{E(title)}">
 <meta name="twitter:description" content="{E(desc)}">
-<link rel="icon" href="{ICON}">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="{ICON}">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>{preload}"""
 
 # ---------- list page ----------

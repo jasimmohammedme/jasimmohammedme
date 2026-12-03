@@ -17,7 +17,9 @@
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="Jasim Mohammed">
 <meta name="twitter:description" content="Jasim Mohammed works across business consulting, technology, and agency operations. Founder of Red Dot Consultancy and scalevirtual.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23000'/%3E%3Ctext x='16' y='16' font-family='Helvetica,Arial,sans-serif' font-size='15' font-weight='600' fill='%23fff' text-anchor='middle' dominant-baseline='central' letter-spacing='-.5'%3EJM%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='104' fill='%230a0a0a'/%3E%3Cpath fill='%23fff' d='M125.5 378.8Q64.9 378.8 53.5 316.1L85.2 310.8Q88.3 330.5 98.9 341.5Q109.6 352.5 125.7 352.5Q143.3 352.5 153.5 340.4Q163.7 328.3 163.7 304.9V163H117.7V136.6H195.9V304.2Q195.9 339 177.1 358.9Q158.3 378.8 125.5 378.8ZM429.3 375.4V216.1Q429.3 189.6 430.9 165.2Q422.6 195.6 416 212.7L354.2 375.4H331.5L269 212.7L259.5 183.9L253.9 165.2L254.4 184L255.1 216.1V375.4H226.3V136.6H268.8L332.4 302.2Q335.8 312.2 338.9 323.6Q342 335.1 343.1 340.2Q344.4 333.4 348.7 319.6Q353.1 305.8 354.6 302.2L417 136.6H458.5V375.4Z'/%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/img/jasim-mohammed-portrait.83428467.webp" as="image" type="image/webp" fetchpriority="high">
 <style>
@@ -109,8 +111,9 @@ body{font-size:16px;line-height:25px}
 .step,.pstep{top:0;bottom:auto}
 .pstep .pp{align-items:start}
 .steps{margin-top:16px}
-.im{transition-timing-function:linear}
-.scrub .im{transition-timing-function:linear}
+.im{transition-duration:.48s;transition-timing-function:cubic-bezier(.5,0,.15,1)}
+.pstep,.pstep .pp .pg,.step{transition:opacity .18s ease,visibility 0s linear .18s}
+.pstep.on,.pstep .pp .pg.on,.step.on{transition:opacity .3s ease .08s,visibility 0s}
 .pstep h2,.step h2{font-size:21px;line-height:28px;margin-bottom:12px}
 .pstep .pp p{font-size:15px;line-height:22px;margin-bottom:8px}
 .step[data-c="0"] p{font-size:15px;line-height:23px;margin-bottom:12px}
@@ -214,13 +217,13 @@ body{font-size:16px;line-height:25px}
 <section class="pstep" data-c="6">
 <p class="no">Late 2024</p>
 <div class="pp">
-<div class="pg" data-p="0"><p>Eventually I stopped all the film, music and the rest, and started my own agency, Red Dot, which I ran as a marketing agency. I was also working with other agencies in the same period, serving international clientele.</p></div>
+<div class="pg" data-p="0"><p>Eventually I stopped all the film, music and the rest, and started my own agency, Red Dot, focused on marketing. I was also working with other agencies in the same period, serving international clientele.</p></div>
 </div>
 </section>
 <section class="pstep" data-c="7">
 <p class="no">Late 2025</p>
 <div class="pp">
-<div class="pg" data-p="0"><p>Bored of remote work, I joined another agency as onsite ops and HR at the same time. I was juggling between all of that agency&#x27;s work and my own agency&#x27;s work at once.</p></div>
+<div class="pg" data-p="0"><p>Bored of remote work, I joined another agency as an onsite ops manager. I was juggling between all of that agency&#x27;s work and my own agency&#x27;s work at once.</p></div>
 </div>
 </section>
 <section class="pstep" data-c="8">
@@ -272,12 +275,12 @@ body{font-size:16px;line-height:25px}
 <section class="mch">
 <figure class="mf"><img src="/assets/img/story/reddot-brand-2024.ef49b422.webp" alt="Laptop screen showing the red.dot brand colours" loading="lazy" decoding="async"></figure>
 <p class="no">Late 2024</p>
-<p>Eventually I stopped all the film, music and the rest, and started my own agency, Red Dot, which I ran as a marketing agency. I was also working with other agencies in the same period, serving international clientele.</p>
+<p>Eventually I stopped all the film, music and the rest, and started my own agency, Red Dot, focused on marketing. I was also working with other agencies in the same period, serving international clientele.</p>
 </section>
 <section class="mch">
 <figure class="mf"><img src="/assets/img/story/office-2025.76b7303a.webp" alt="Office desks with computers and a screen showing a studio logo" loading="lazy" decoding="async"></figure>
 <p class="no">Late 2025</p>
-<p>Bored of remote work, I joined another agency as onsite ops and HR at the same time. I was juggling between all of that agency&#x27;s work and my own agency&#x27;s work at once.</p>
+<p>Bored of remote work, I joined another agency as an onsite ops manager. I was juggling between all of that agency&#x27;s work and my own agency&#x27;s work at once.</p>
 </section>
 <section class="mch">
 <figure class="mf"><img src="/assets/img/story/work-2026.75a980cb.webp" alt="Laptops and a monitor showing workflow diagrams and messages" loading="lazy" decoding="async"></figure>
@@ -339,7 +342,7 @@ bar.addEventListener('pointerdown',function(e){if(busy||e.button>0)return;e.prev
 var sx=0,sq=false;bar.addEventListener('pointermove',function(e){if(!drag)return;sx=e.clientX;if(!sq){sq=true;requestAnimationFrame(function(){sq=false;if(drag)scrubTo(sx)})}});
 function endDrag(){if(!drag)return;drag=false;story.classList.remove('scrub');lockUntil=Date.now()+250}
 bar.addEventListener('pointerup',endDrag);bar.addEventListener('pointercancel',endDrag);bar.addEventListener('lostpointercapture',endDrag);
-function go(d){var t=Math.max(0,Math.min(N-1,cur+d));if(t===cur)return;lockUntil=Date.now()+450;set(t)}
+function go(d){var t=Math.max(0,Math.min(N-1,cur+d));if(t===cur)return;lockUntil=Date.now()+(wide.matches?450:340);set(t)}
 /* one step per gesture: a flick, its momentum, a swipe or a key press each move exactly one step */
 addEventListener('wheel',function(e){if(e.ctrlKey)return;e.preventDefault();if(drag||busy)return;
  var dy=Math.abs(e.deltaY)>=Math.abs(e.deltaX)?e.deltaY:e.deltaX,a=Math.abs(dy),now=Date.now();if(!a)return;
