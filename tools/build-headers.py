@@ -8,11 +8,12 @@ for f in glob.glob(os.path.join(root,'**','*.html'), recursive=True):
         hashes.add("'sha256-" + base64.b64encode(hashlib.sha256(m.group(1).encode()).digest()).decode() + "'")
 csp = "; ".join([
   "default-src 'none'",
-  "script-src 'self' " + " ".join(sorted(hashes)),   # 'self' covers Cloudflare's email-decode script
+  # 'self' covers Cloudflare's email-decode script; the insights host is Cloudflare Web Analytics
+  "script-src 'self' https://static.cloudflareinsights.com " + " ".join(sorted(hashes)),
   "style-src 'self' 'unsafe-inline'",
   "img-src 'self' data:",
   "font-src 'self'",
-  "connect-src 'self'",
+  "connect-src 'self' https://cloudflareinsights.com",
   "form-action 'none'",
   "base-uri 'none'",
   "frame-ancestors 'none'",
