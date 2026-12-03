@@ -10,7 +10,8 @@ A single black page. No framework, no build step.
 ```
 /
 ├── index.html                       Home: intro + year-by-year scroll story (photos slide up, text fades in place)
-├── writings/index.html             Writings page (placeholder: "See you soon.", noindex)
+├── writings/index.html              Writings list (date, then clickable title)
+├── writings/<slug>/index.html       One writing
 ├── assets/
 │   ├── fonts/inter.woff2            Inter (SIL Open Font License), weights 400–600, Latin subset
 │   └── img/                         Portrait + story/ photos (≤1400px, lazy-loaded)
