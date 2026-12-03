@@ -57,6 +57,8 @@ main{padding-top:52px}
 .step,.pstep{position:absolute;left:0;right:0;bottom:0;max-width:500px;opacity:0;visibility:hidden;transition:opacity .25s ease,visibility 0s linear .25s}
 .step.on,.pstep.on{opacity:1;visibility:visible;transition:opacity .45s ease .15s,visibility 0s}
 .step .no,.pstep .no,.mch .no{color:#8f8f8f;font-size:14px;line-height:20px;margin:0 0 10px}
+@media (max-width:900px){.pstep .no{margin-bottom:7px}}
+@media (max-width:900px) and (max-height:640px){.pstep .pp p,.step[data-c="0"] p{font-size:14px;line-height:21px}.steps{margin-top:12px}}
 .step h2,.pstep h2,.mch h2{font-size:26px;line-height:34px;font-weight:600;color:#fff;margin:0 0 18px;letter-spacing:-.01em}
 .pstep .pp p{font-size:16px;line-height:26px;color:#cfcfcf;margin:0 0 14px}
 .pstep .pp p:last-child{margin-bottom:0}
@@ -99,9 +101,9 @@ body{font-size:16px;line-height:25px}
 .side .hd .id b{font-size:22px;line-height:28px}
 .step,.pstep{top:0;bottom:auto}
 .pstep .pp{align-items:start}
-.steps{margin-top:22px}
+.steps{margin-top:16px}
 .pstep h2,.step h2{font-size:21px;line-height:28px;margin-bottom:12px}
-.pstep .pp p{font-size:15px;line-height:23px;margin-bottom:10px}
+.pstep .pp p{font-size:15px;line-height:22px;margin-bottom:8px}
 .step[data-c="0"] p{font-size:15px;line-height:23px;margin-bottom:12px}
 .count{margin-top:16px}
 }
@@ -198,7 +200,7 @@ body{font-size:16px;line-height:25px}
 <section class="pstep" data-c="5">
 <p class="no">Late 2024</p>
 <div class="pp">
-<div class="pg" data-p="0"><p>By the end of the year nothing was really working. But I had learned a great deal about how an agency should actually be run, so I started one more time, properly, and that became Red Dot.</p><p>I was working with other agencies through the same period too, serving international clients remotely.</p></div>
+<div class="pg" data-p="0"><p>By the end of the year nothing was working. But I had learned how an agency should be run, so I started one more time, properly, and that became Red Dot. I was working with other agencies through the same period too, serving international clients remotely.</p></div>
 </div>
 </section>
 <section class="pstep" data-c="6">
@@ -252,8 +254,7 @@ body{font-size:16px;line-height:25px}
 <section class="mch">
 <figure class="mf"><img src="/assets/img/story/reddot-brand-2024.webp" alt="Laptop screen showing the red.dot brand colours" loading="lazy" decoding="async"></figure>
 <p class="no">Late 2024</p>
-<p>By the end of the year nothing was really working. But I had learned a great deal about how an agency should actually be run, so I started one more time, properly, and that became Red Dot.</p>
-<p>I was working with other agencies through the same period too, serving international clients remotely.</p>
+<p>By the end of the year nothing was working. But I had learned how an agency should be run, so I started one more time, properly, and that became Red Dot. I was working with other agencies through the same period too, serving international clients remotely.</p>
 </section>
 <section class="mch">
 <figure class="mf"><img src="/assets/img/story/office-2025.webp" alt="Office desks with computers and a screen showing a studio logo" loading="lazy" decoding="async"></figure>
@@ -300,7 +301,7 @@ function fit(){if(wide.matches){story.style.removeProperty('--rh');return}
   base=parseFloat(cs.paddingTop)+parseFloat(cs.paddingBottom)+hd.offsetHeight+cnt.offsetHeight+parseFloat(getComputedStyle(cnt).marginTop)+28,
   vh=story.clientHeight,most=0;
  texts.concat(pchs).forEach(function(el){if(getComputedStyle(el).display==='none')return;var h=el.offsetHeight;if(h>most)most=h});
- story.style.setProperty('--rh',Math.round(Math.max(vh*.26,Math.min(vh-base-most,story.clientWidth*1.25,vh*.62)))+'px')}
+ story.style.setProperty('--rh',Math.round(Math.max(vh*.30,Math.min(vh-base-most,story.clientWidth*1.32,vh*.72)))+'px')}
 function layout(){var im=T&&cur>=0?T[cur][0]:0;T=wide.matches?DK:PH;N=T.length;fit();jump(im)}
 /* tapping the name deep in the story deals every photo back, slow-fast-slow, to the portrait */
 function rewind(){var from=cur;if(from<=0||busy)return;busy=true;lockUntil=Infinity;story.classList.add('rw');
