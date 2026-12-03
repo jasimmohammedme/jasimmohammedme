@@ -17,6 +17,7 @@ A single black page. No framework, no build step.
 │   ├── img/                         WebP photos (portrait, story/, writings)
 ├── tools/build-writings.py          Regenerates the Writings pages and sitemap
 ├── tools/build-headers.py           Rebuilds vercel.json CSP hashes after any HTML change
+├── tools/fingerprint.py             Renames images to name.<hash>.webp so caches never serve old copies
 ├── robots.txt
 ├── sitemap.xml
 └── vercel.json                      Clean URLs, legacy redirects, cache + security headers

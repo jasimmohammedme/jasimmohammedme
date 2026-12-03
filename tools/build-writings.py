@@ -73,8 +73,8 @@ items = "\n".join(
 list_html = head("Writings | Jasim Mohammed",
   "Writings by Jasim Mohammed on building and running businesses.",
   "https://jasimmohammed.co/writings", '\n<meta property="og:type" content="website">',
-  '\n<link rel="preload" href="/assets/img/writings-wide-900.webp" as="image" type="image/webp" media="(max-width:900px)" imagesrcset="/assets/img/writings-wide-600.webp 600w, /assets/img/writings-wide-900.webp 900w, /assets/img/writings-wide-1200.webp 1200w" imagesizes="100vw" fetchpriority="high">'
-  '\n<link rel="preload" href="/assets/img/writings-tall-1200.webp" as="image" type="image/webp" media="(min-width:901px)" imagesrcset="/assets/img/writings-tall-800.webp 800w, /assets/img/writings-tall-1200.webp 1200w, /assets/img/writings-tall-1600.webp 1600w" imagesizes="56vw" fetchpriority="high">') + f"""
+  '\n<link rel="preload" href="/assets/img/writings-wide-900.ff850d6a.webp" as="image" type="image/webp" media="(max-width:900px)" imagesrcset="/assets/img/writings-wide-600.7849da6e.webp 600w, /assets/img/writings-wide-900.ff850d6a.webp 900w, /assets/img/writings-wide-1200.9003e530.webp 1200w" imagesizes="100vw" fetchpriority="high">'
+  '\n<link rel="preload" href="/assets/img/writings-tall-1200.9408d66e.webp" as="image" type="image/webp" media="(min-width:901px)" imagesrcset="/assets/img/writings-tall-800.271f7b90.webp 800w, /assets/img/writings-tall-1200.9408d66e.webp 1200w, /assets/img/writings-tall-1600.d325f5ce.webp 1600w" imagesizes="56vw" fetchpriority="high">') + f"""
 <style>
 {FONT}
 @view-transition{{navigation:auto}}
@@ -134,8 +134,8 @@ nav a{{font-size:15px}}
 <div class="scene">
 <div class="imgs">
 <figure class="im" id="ph"><picture>
-<source media="(max-width:900px)" srcset="/assets/img/writings-wide-600.webp 600w, /assets/img/writings-wide-900.webp 900w, /assets/img/writings-wide-1200.webp 1200w" sizes="100vw">
-<img src="/assets/img/writings-tall-1200.webp" srcset="/assets/img/writings-tall-800.webp 800w, /assets/img/writings-tall-1200.webp 1200w, /assets/img/writings-tall-1600.webp 1600w" sizes="56vw" alt="Jasim Mohammed in silhouette on a hilltop at dusk" width="1200" height="1412" fetchpriority="high">
+<source media="(max-width:900px)" srcset="/assets/img/writings-wide-600.7849da6e.webp 600w, /assets/img/writings-wide-900.ff850d6a.webp 900w, /assets/img/writings-wide-1200.9003e530.webp 1200w" sizes="100vw">
+<img src="/assets/img/writings-tall-1200.9408d66e.webp" srcset="/assets/img/writings-tall-800.271f7b90.webp 800w, /assets/img/writings-tall-1200.9408d66e.webp 1200w, /assets/img/writings-tall-1600.d325f5ce.webp 1600w" sizes="56vw" alt="Jasim Mohammed in silhouette on a hilltop at dusk" width="1200" height="1412" fetchpriority="high">
 </picture></figure>
 </div>
 <div class="side">
