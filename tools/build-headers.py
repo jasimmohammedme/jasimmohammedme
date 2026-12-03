@@ -9,7 +9,7 @@ for f in glob.glob(os.path.join(root,'**','*.html'), recursive=True):
 csp = "; ".join([
   "default-src 'none'",
   # 'self' covers Cloudflare's email-decode script; the insights host is Cloudflare Web Analytics
-  "script-src 'self' https://static.cloudflareinsights.com " + " ".join(sorted(hashes)),
+  "script-src 'self' 'inline-speculation-rules' https://static.cloudflareinsights.com " + " ".join(sorted(hashes)),
   "style-src 'self' 'unsafe-inline'",
   "img-src 'self' data:",
   "font-src 'self'",

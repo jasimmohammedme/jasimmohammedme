@@ -63,7 +63,7 @@
       "headers": [
         {
           "key": "Content-Security-Policy",
-          "value": "default-src 'none'; script-src 'self' https://static.cloudflareinsights.com 'sha256-1tSVwu8k+AnEB1ALTRBOlnLt7n+jPUvJpZJzWq/Ksdo=' 'sha256-A1g+Pk1Nj43u5aFyBiZ1QLyaaJ5ytR5ISr/N4tad7/Q=' 'sha256-E6a1vpCMw+NGhIlkjD23EDIUEOxrvetBZsSG3Z0X86g=' 'sha256-RIQ23cdtmKhB8Ir6+MIUgWjd2awY1nF8vX8iQr9rndM=' 'sha256-U6m1Od1jaNSJIFBl7ylf+AwhdzNHmJYP3JOGGB5E+f8=' 'sha256-mjY3H1bT4U7Vz977e75R20yG2ztu59xuxW7hO70Wfjk='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://cloudflareinsights.com; form-action 'none'; base-uri 'none'; frame-ancestors 'none'; object-src 'none'; manifest-src 'self'; upgrade-insecure-requests"
+          "value": "default-src 'none'; script-src 'self' 'inline-speculation-rules' https://static.cloudflareinsights.com 'sha256-1tSVwu8k+AnEB1ALTRBOlnLt7n+jPUvJpZJzWq/Ksdo=' 'sha256-A1g+Pk1Nj43u5aFyBiZ1QLyaaJ5ytR5ISr/N4tad7/Q=' 'sha256-A6nTqd2bTz5hKqMtaf+5lxbV57srMJAyjFatQBmLDEM=' 'sha256-C/fcsKWD88ZDpTQQx19zwwUaOQbaCFJ6IEBF8ibjomY=' 'sha256-E6a1vpCMw+NGhIlkjD23EDIUEOxrvetBZsSG3Z0X86g=' 'sha256-LWMhKY2+7ofCrmuGN+ZWDCjIXCIhNGRXtL1sSs/eXO4=' 'sha256-RIQ23cdtmKhB8Ir6+MIUgWjd2awY1nF8vX8iQr9rndM=' 'sha256-U6m1Od1jaNSJIFBl7ylf+AwhdzNHmJYP3JOGGB5E+f8=' 'sha256-mjY3H1bT4U7Vz977e75R20yG2ztu59xuxW7hO70Wfjk='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://cloudflareinsights.com; form-action 'none'; base-uri 'none'; frame-ancestors 'none'; object-src 'none'; manifest-src 'self'; upgrade-insecure-requests"
         },
         {
           "key": "Strict-Transport-Security",
