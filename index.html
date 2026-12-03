@@ -62,7 +62,7 @@ main{padding-top:52px}
 .scrub .bar::before{background:#3d3d3d}
 .scrub .bar i{background:#e8250f;transition:transform .12s ease-out,background .2s}
 .scrub .im{transition-duration:.3s}
-.pstep .pp{display:grid}
+.pstep .pp{display:grid;align-items:end}
 .pstep .pp .pg{grid-area:1/1;opacity:0;visibility:hidden;transition:opacity .25s ease,visibility 0s linear .25s}
 .pstep .pp .pg.on{opacity:1;visibility:visible;transition:opacity .45s ease .15s,visibility 0s}
 .rw .step,.rw .pstep{opacity:0!important;transition:opacity .2s!important}
@@ -92,6 +92,7 @@ body{font-size:16px;line-height:25px}
 .side{padding:20px 20px 18px}
 .side .hd .id b{font-size:22px;line-height:28px}
 .step,.pstep{top:0;bottom:auto}
+.pstep .pp{align-items:start}
 .steps{margin-top:22px}
 .pstep h2,.step h2{font-size:21px;line-height:28px;margin-bottom:12px}
 .pstep .pp p{font-size:15px;line-height:23px;margin-bottom:10px}
@@ -149,10 +150,9 @@ body{font-size:16px;line-height:25px}
 <figure class="im" data-s="6" style="z-index:6"><img data-src="/assets/img/story/advea-2023.jpg" alt="A laptop on a bed showing the Advea brand, with a book beside it"></figure>
 <figure class="im" data-s="7" style="z-index:7"><img data-src="/assets/img/story/shortfilm-2024.jpg" alt="Jasim Mohammed with a camera crew on a beach during a short film shoot"></figure>
 <figure class="im" data-s="8" style="z-index:8"><img data-src="/assets/img/story/reddot-brand-2024.jpg" alt="Laptop screen showing the red.dot brand colours"></figure>
-<figure class="im fit" data-s="9" style="z-index:9"><img data-src="/assets/img/story/offer-2025.jpg" alt="Email reply asking Jasim when he is available for an interview for a social media role"></figure>
-<figure class="im" data-s="10" style="z-index:10"><img data-src="/assets/img/story/office-2025.jpg" alt="Office desks with computers and a screen showing a studio logo"></figure>
-<figure class="im" data-s="11" style="z-index:11"><img data-src="/assets/img/story/work-2026.jpg" alt="Laptops and a monitor showing workflow diagrams and messages"></figure>
-<figure class="im" data-s="12" style="z-index:12"><img data-src="/assets/img/story/redpacific.jpg" alt="Red Pacific Enterprises logo"></figure>
+<figure class="im" data-s="9" style="z-index:9"><img data-src="/assets/img/story/office-2025.jpg" alt="Office desks with computers and a screen showing a studio logo"></figure>
+<figure class="im" data-s="10" style="z-index:10"><img data-src="/assets/img/story/work-2026.jpg" alt="Laptops and a monitor showing workflow diagrams and messages"></figure>
+<figure class="im" data-s="11" style="z-index:11"><img data-src="/assets/img/story/redpacific.jpg" alt="Red Pacific Enterprises logo"></figure>
 </div>
 <div class="side">
 <header class="hd">
@@ -167,55 +167,49 @@ body{font-size:16px;line-height:25px}
 <section class="pstep" data-c="1">
 <p class="no">2011</p>
 <div class="pp">
-<div class="pg" data-p="0"><p>Born in 2004 and brought up in Thiruvananthapuram. Computers, science fiction and video games were a big part of my life. By ten, I was building websites.</p></div>
+<div class="pg" data-p="0"><p>Born in 2004 and brought up in Thiruvananthapuram. Computers, science fiction and video games were a big part of my life, and by the time I was ten I was building my own websites.</p></div>
 </div>
 </section>
 <section class="pstep" data-c="2">
 <p class="no">2019</p>
 <div class="pp">
-<div class="pg" data-p="0"><p>I got my first phone, let go of my ambition to become a software engineer, and decided I wanted to be a photographer.</p></div>
+<div class="pg" data-p="0"><p>I got my first phone, let go of my ambition to become a software engineer, and decided I wanted to be a photographer instead.</p></div>
 </div>
 </section>
 <section class="pstep" data-c="3">
-<p class="no">2020</p>
+<p class="no">2020 — 2022</p>
 <div class="pp">
-<div class="pg" data-p="0"><p>Then I started doing graphic design, and started a social media agency that made a little money from brand promotions.</p></div>
-<div class="pg" data-p="1"><p>It shut down, because I did not know how to keep it running.</p><p>I started several other small businesses around then, printing and reselling among them, and they failed too.</p></div>
+<div class="pg" data-p="0"><p>Graphic design came next, and it grew into my first real venture: a social media agency that made a little money running brand promotions.</p></div>
+<div class="pg" data-p="1"><p>It shut down, because I had no idea how to keep a business running. I tried a few more around the same time, printing and reselling among them, and they went the same way.</p></div>
+<div class="pg" data-p="2"><p>Music came back in the middle of all this. I had played on a tablet as a child, so I bought a guitar, started a band in college and played lead.</p></div>
 </div>
 </section>
 <section class="pstep" data-c="4">
-<p class="no">2022</p>
+<p class="no">2023 — 2024</p>
 <div class="pp">
-<div class="pg" data-p="0"><p>I had played music on a tablet as a child, so this time I bought a guitar, started a band in college and played lead guitar.</p></div>
+<div class="pg" data-p="0"><p>I co-founded another agency with a friend, and we called it Advea.</p></div>
+<div class="pg" data-p="1"><p>The creative side still had a hold on me, so I tried making a short film as well, shot on the beaches near home and edited ourselves.</p></div>
 </div>
 </section>
 <section class="pstep" data-c="5">
-<p class="no">2023</p>
+<p class="no">Late 2024</p>
 <div class="pp">
-<div class="pg" data-p="0"><p>I co-founded another agency with a friend, Advea.</p></div>
-<div class="pg" data-p="1"><p>I also tried making a short film.</p></div>
+<div class="pg" data-p="0"><p>By the end of the year nothing was really working. But I had learned a great deal about how an agency should actually be run, so I started one more time, properly, and that became Red Dot.</p><p>I was working with other agencies through the same period too, serving international clients remotely.</p></div>
 </div>
 </section>
 <section class="pstep" data-c="6">
-<p class="no">2024</p>
+<p class="no">2025</p>
 <div class="pp">
-<div class="pg" data-p="0"><p>Neither creative path worked out for me. Then I started Red Dot.</p></div>
-<div class="pg" data-p="1"><p>I also joined an agency in-house.</p></div>
+<div class="pg" data-p="0"><p>I also joined another agency and worked on site there, managing operations, HR and client success.</p></div>
 </div>
 </section>
 <section class="pstep" data-c="7">
-<p class="no">2025</p>
+<p class="no">2026</p>
 <div class="pp">
-<div class="pg" data-p="0"><p>I managed operations, HR and client success there.</p></div>
+<div class="pg" data-p="0"><p>I stopped everything else and put my focus on Red Dot, shifting it from marketing into consulting, IT and AI. Alongside it I kicked off scalevirtual, providing AI-enabled human operations for agencies around the world.</p></div>
 </div>
 </section>
 <section class="pstep" data-c="8">
-<p class="no">2026</p>
-<div class="pp">
-<div class="pg" data-p="0"><p>I started scalevirtual, providing AI-enabled human operations for agencies, and shifted Red Dot&#x27;s focus from marketing into IT and AI consulting.</p></div>
-</div>
-</section>
-<section class="pstep" data-c="9">
 <p class="no">Today</p>
 <div class="pp">
 <div class="pg" data-p="0"><p>Everything now runs under one name: Red Pacific Enterprises. The world is moving faster than most companies can answer. We build the ones that can.</p><p>If you're building something, or want to, write to <a href="mailto:contact@redpacificenterprises.com">contact@redpacificenterprises.com</a>.</p></div>
@@ -230,49 +224,44 @@ body{font-size:16px;line-height:25px}
 <section class="mch">
 <figure class="mf"><img src="/assets/img/story/home-2011.jpg" alt="Jasim as a young boy at home, standing beside an old television" loading="lazy" decoding="async"></figure>
 <p class="no">2011</p>
-<p>Born in 2004 and brought up in Thiruvananthapuram. Computers, science fiction and video games were a big part of my life. By ten, I was building websites.</p>
+<p>Born in 2004 and brought up in Thiruvananthapuram. Computers, science fiction and video games were a big part of my life, and by the time I was ten I was building my own websites.</p>
 </section>
 <section class="mch">
 <figure class="mf"><img src="/assets/img/story/leaf-2019.jpg" alt="Close-up of a green leaf with water drops" loading="lazy" decoding="async"></figure>
 <p class="no">2019</p>
-<p>I got my first phone, let go of my ambition to become a software engineer, and decided I wanted to be a photographer.</p>
+<p>I got my first phone, let go of my ambition to become a software engineer, and decided I wanted to be a photographer instead.</p>
 </section>
 <section class="mch">
 <figure class="mf"><img src="/assets/img/story/nedd-2020.jpg" alt="Desktop computer in a blue-lit room showing an early brand logo" loading="lazy" decoding="async"></figure>
 <figure class="mf"><img src="/assets/img/story/agency-2020.jpg" alt="Someone with headphones working at a monitor and phone in a blue-lit room" loading="lazy" decoding="async"></figure>
-<p class="no">2020</p>
-<p>Then I started doing graphic design, and started a social media agency that made a little money from brand promotions.</p>
-<p>It shut down, because I did not know how to keep it running.</p>
-<p>I started several other small businesses around then, printing and reselling among them, and they failed too.</p>
-</section>
-<section class="mch">
 <figure class="mf"><img src="/assets/img/story/stage-2022.jpg" alt="Jasim Mohammed playing guitar on stage with his college band" loading="lazy" decoding="async"></figure>
-<p class="no">2022</p>
-<p>I had played music on a tablet as a child, so this time I bought a guitar, started a band in college and played lead guitar.</p>
+<p class="no">2020 — 2022</p>
+<p>Graphic design came next, and it grew into my first real venture: a social media agency that made a little money running brand promotions.</p>
+<p>It shut down, because I had no idea how to keep a business running. I tried a few more around the same time, printing and reselling among them, and they went the same way.</p>
+<p>Music came back in the middle of all this. I had played on a tablet as a child, so I bought a guitar, started a band in college and played lead.</p>
 </section>
 <section class="mch">
 <figure class="mf"><img src="/assets/img/story/advea-2023.jpg" alt="A laptop on a bed showing the Advea brand, with a book beside it" loading="lazy" decoding="async"></figure>
 <figure class="mf"><img src="/assets/img/story/shortfilm-2024.jpg" alt="Jasim Mohammed with a camera crew on a beach during a short film shoot" loading="lazy" decoding="async"></figure>
-<p class="no">2023</p>
-<p>I co-founded another agency with a friend, Advea.</p>
-<p>I also tried making a short film.</p>
+<p class="no">2023 — 2024</p>
+<p>I co-founded another agency with a friend, and we called it Advea.</p>
+<p>The creative side still had a hold on me, so I tried making a short film as well, shot on the beaches near home and edited ourselves.</p>
 </section>
 <section class="mch">
 <figure class="mf"><img src="/assets/img/story/reddot-brand-2024.jpg" alt="Laptop screen showing the red.dot brand colours" loading="lazy" decoding="async"></figure>
-<figure class="mf fit"><img src="/assets/img/story/offer-2025.jpg" alt="Email reply asking Jasim when he is available for an interview for a social media role" loading="lazy" decoding="async"></figure>
-<p class="no">2024</p>
-<p>Neither creative path worked out for me. Then I started Red Dot.</p>
-<p>I also joined an agency in-house.</p>
+<p class="no">Late 2024</p>
+<p>By the end of the year nothing was really working. But I had learned a great deal about how an agency should actually be run, so I started one more time, properly, and that became Red Dot.</p>
+<p>I was working with other agencies through the same period too, serving international clients remotely.</p>
 </section>
 <section class="mch">
 <figure class="mf"><img src="/assets/img/story/office-2025.jpg" alt="Office desks with computers and a screen showing a studio logo" loading="lazy" decoding="async"></figure>
 <p class="no">2025</p>
-<p>I managed operations, HR and client success there.</p>
+<p>I also joined another agency and worked on site there, managing operations, HR and client success.</p>
 </section>
 <section class="mch">
 <figure class="mf"><img src="/assets/img/story/work-2026.jpg" alt="Laptops and a monitor showing workflow diagrams and messages" loading="lazy" decoding="async"></figure>
 <p class="no">2026</p>
-<p>I started scalevirtual, providing AI-enabled human operations for agencies, and shifted Red Dot&#x27;s focus from marketing into IT and AI consulting.</p>
+<p>I stopped everything else and put my focus on Red Dot, shifting it from marketing into consulting, IT and AI. Alongside it I kicked off scalevirtual, providing AI-enabled human operations for agencies around the world.</p>
 </section>
 <section class="mch">
 <figure class="mf"><img src="/assets/img/story/redpacific.jpg" alt="Red Pacific Enterprises logo" loading="lazy" decoding="async"></figure>
@@ -283,7 +272,7 @@ body{font-size:16px;line-height:25px}
 </div>
 <script>
 (function(){
-var DK=[[0,"0"],[1,"1.0"],[2,"2.0"],[3,"3.0"],[4,"3.1"],[5,"4.0"],[6,"5.0"],[7,"5.1"],[8,"6.0"],[9,"6.1"],[10,"7.0"],[11,"8.0"],[12,"9.0"]],PH=[[0,"0"],[1,"1.0"],[2,"2.0"],[3,"3.0"],[4,"3.1"],[5,"4.0"],[6,"5.0"],[7,"5.1"],[8,"6.0"],[9,"6.1"],[10,"7.0"],[11,"8.0"],[12,"9.0"]],
+var DK=[[0,"0"],[1,"1.0"],[2,"2.0"],[3,"3.0"],[4,"3.1"],[5,"3.2"],[6,"4.0"],[7,"4.1"],[8,"5.0"],[9,"6.0"],[10,"7.0"],[11,"8.0"]],PH=[[0,"0"],[1,"1.0"],[2,"2.0"],[3,"3.0"],[4,"3.1"],[5,"3.2"],[6,"4.0"],[7,"4.1"],[8,"5.0"],[9,"6.0"],[10,"7.0"],[11,"8.0"]],
  root=document.documentElement,story=document.getElementById('story'),ci=document.getElementById('ci'),
  slides=[].slice.call(story.querySelectorAll('.im')),texts=[].slice.call(story.querySelectorAll('[data-t]')),bar=story.querySelector('.bar'),drag=false,pchs=[].slice.call(story.querySelectorAll('.pstep')),busy=false,
  wide=matchMedia('(min-width:901px)'),T=null,N=0,cur=-1,shown=null,lockUntil=0,lastWheel=0,prevAbs=0,armed=false,ty=0,fired=false,KEY='jm-story';
