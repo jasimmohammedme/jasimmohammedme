@@ -26,7 +26,7 @@ html{-webkit-text-size-adjust:100%;height:100%}
 body{margin:0;height:100%;overflow:hidden;background:#000000;color:#ededed;font:18px/28px Inter,sans-serif;-webkit-font-smoothing:antialiased}
 ::selection{background:#ededed;color:#000000}
 a{color:inherit}
-.scene{height:100%;display:grid;grid-template-columns:calc(min(46vw,640px) + 128px) minmax(460px,1fr);overflow:hidden}
+.scene{height:100%;display:grid;grid-template-columns:min(calc(100svh * 0.75),56vw) minmax(420px,1fr);overflow:hidden}
 .ph{position:relative;margin:0;overflow:hidden;background:#000}
 .ph img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 42%}
 .side{display:flex;flex-direction:column;min-width:0;padding:56px 64px 48px;overflow-y:auto;overscroll-behavior:contain}
@@ -49,7 +49,7 @@ main{flex:1;display:flex;align-items:flex-end;padding-top:56px}
 html,body{height:auto;overflow:visible}
 body{font-size:16px;line-height:25px}
 .scene{display:block;height:auto}
-.ph{height:auto;aspect-ratio:1194/1400}
+.ph{height:auto;aspect-ratio:3/4}
 .side{padding:20px 20px 48px;overflow:visible}
 .id b{font-size:22px;line-height:28px}
 nav a{font-size:15px}
@@ -61,7 +61,7 @@ main{display:block;padding-top:26px}
 </head>
 <body>
 <div class="scene">
-<figure class="ph"><img src="/assets/img/hilltop-full.jpg" alt="Jasim Mohammed in silhouette on a hilltop at dusk" width="1194" height="1400" fetchpriority="high"></figure>
+<figure class="ph"><img src="/assets/img/writings-1600.jpg" srcset="/assets/img/writings-800.jpg 800w, /assets/img/writings-1600.jpg 1600w" sizes="(max-width:900px) 100vw, 56vw" alt="Jasim Mohammed in silhouette on a hilltop at dusk" width="1600" height="2133" fetchpriority="high"></figure>
 <div class="side">
 <header class="hd">
 <a class="id" href="/"><b>Jasim Mohammed</b></a>
