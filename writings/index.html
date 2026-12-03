@@ -19,7 +19,8 @@
 <meta name="twitter:description" content="Writings by Jasim Mohammed on building and running businesses.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23000'/%3E%3Ctext x='16' y='16' font-family='Helvetica,Arial,sans-serif' font-size='15' font-weight='600' fill='%23fff' text-anchor='middle' dominant-baseline='central' letter-spacing='-.5'%3EJM%3C/text%3E%3C/svg%3E">
 <link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/assets/img/writings-800.webp" as="image" type="image/webp" imagesrcset="/assets/img/writings-800.webp 800w, /assets/img/writings-1200.webp 1200w, /assets/img/writings-1600.webp 1600w" imagesizes="(max-width:900px) 100vw, 56vw" fetchpriority="high">
+<link rel="preload" href="/assets/img/writings-wide-900.webp" as="image" type="image/webp" media="(max-width:900px)" imagesrcset="/assets/img/writings-wide-600.webp 600w, /assets/img/writings-wide-900.webp 900w, /assets/img/writings-wide-1200.webp 1200w" imagesizes="100vw" fetchpriority="high">
+<link rel="preload" href="/assets/img/writings-tall-1200.webp" as="image" type="image/webp" media="(min-width:901px)" imagesrcset="/assets/img/writings-tall-800.webp 800w, /assets/img/writings-tall-1200.webp 1200w, /assets/img/writings-tall-1600.webp 1600w" imagesizes="56vw" fetchpriority="high">
 <style>
 @font-face{font-family:Inter;font-style:normal;font-weight:400 600;font-display:swap;src:url(/assets/fonts/inter.woff2) format('woff2')}
 @view-transition{navigation:auto}
@@ -73,7 +74,10 @@ nav a{font-size:15px}
 <div class="story">
 <div class="scene">
 <div class="imgs">
-<figure class="im" id="ph"><img src="/assets/img/writings-1600.webp" srcset="/assets/img/writings-800.webp 800w, /assets/img/writings-1200.webp 1200w, /assets/img/writings-1600.webp 1600w" sizes="(max-width:900px) 100vw, 56vw" alt="Jasim Mohammed in silhouette on a hilltop at dusk" width="1600" height="2133" fetchpriority="high"></figure>
+<figure class="im" id="ph"><picture>
+<source media="(max-width:900px)" srcset="/assets/img/writings-wide-600.webp 600w, /assets/img/writings-wide-900.webp 900w, /assets/img/writings-wide-1200.webp 1200w" sizes="100vw">
+<img src="/assets/img/writings-tall-1200.webp" srcset="/assets/img/writings-tall-800.webp 800w, /assets/img/writings-tall-1200.webp 1200w, /assets/img/writings-tall-1600.webp 1600w" sizes="56vw" alt="Jasim Mohammed in silhouette on a hilltop at dusk" width="1200" height="1412" fetchpriority="high">
+</picture></figure>
 </div>
 <div class="side">
 <header class="hd">
