@@ -154,6 +154,7 @@ nav a{{font-size:15px}}
 <script type="speculationrules">{{"prerender":[{{"where":{{"href_matches":"/writings/*"}},"eagerness":"moderate"}}],"prefetch":[{{"where":{{"href_matches":"/*"}},"eagerness":"moderate"}}]}}</script>
 <script>
 (function(){{
+var cp=document.querySelector('.hd [aria-current=page]');if(cp)cp.addEventListener('click',function(e){{if(!(e.metaKey||e.ctrlKey||e.shiftKey||e.button))e.preventDefault()}});
 var ph=document.getElementById('ph'),ls=document.getElementById('ls'),story=document.querySelector('.story'),
  side=document.querySelector('.side'),wide=matchMedia('(min-width:901px)');
 /* phones: the photo takes whatever height the list does not need, as on the home page */

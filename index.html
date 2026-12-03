@@ -167,7 +167,7 @@ body{font-size:16px;line-height:25px}
 <figure class="im" data-s="6" style="z-index:6"><img data-src="/assets/img/story/shortfilm-2024.572c5cb5.webp" alt="Jasim Mohammed with a camera crew on a beach during a short film shoot"></figure>
 <figure class="im" data-s="7" style="z-index:7"><img data-src="/assets/img/story/reddot-brand-2024.ef49b422.webp" alt="Laptop screen showing the red.dot brand colours"></figure>
 <figure class="im" data-s="8" style="z-index:8"><img data-src="/assets/img/story/office-2025.73d26585.webp" alt="Office desks with computers and a screen showing a studio logo"></figure>
-<figure class="im" data-s="9" style="z-index:9"><img data-src="/assets/img/story/work-2026.f54588a1.webp" alt="Laptops and a monitor showing workflow diagrams and messages"></figure>
+<figure class="im" data-s="9" style="z-index:9"><img data-src="/assets/img/story/work-2026.75a980cb.webp" alt="Laptops and a monitor showing workflow diagrams and messages"></figure>
 <figure class="im" data-s="10" style="z-index:10"><img data-src="/assets/img/story/redpacific.0aed0913.webp" alt="Red Pacific Enterprises logo"></figure>
 </div>
 <div class="side">
@@ -280,7 +280,7 @@ body{font-size:16px;line-height:25px}
 <p>Bored of remote work, I joined another agency as onsite ops and HR at the same time. I was juggling between all of that agency&#x27;s work and my own agency&#x27;s work at once.</p>
 </section>
 <section class="mch">
-<figure class="mf"><img src="/assets/img/story/work-2026.f54588a1.webp" alt="Laptops and a monitor showing workflow diagrams and messages" loading="lazy" decoding="async"></figure>
+<figure class="mf"><img src="/assets/img/story/work-2026.75a980cb.webp" alt="Laptops and a monitor showing workflow diagrams and messages" loading="lazy" decoding="async"></figure>
 <p class="no">2026</p>
 <p>I stopped everything else, and put my entire focus on Red Dot, shifting it from marketing into consulting, IT and AI.</p>
 <p>Alongside it I started scalevirtual, providing AI-enabled human ops for agencies around the world.</p>
@@ -327,7 +327,7 @@ function rewind(){var from=cur;if(from<=0||busy)return;busy=true;lockUntil=Infin
  set(from-1);from=cur;var D=Math.min(950,280+from*20),t0=performance.now();
  requestAnimationFrame(function f(now){var x=Math.min(1,(now-t0)/D),e=x<.5?2*x*x:1-Math.pow(-2*x+2,2)/2;set(Math.round(from*(1-e)));
   if(x<1)requestAnimationFrame(f);else{story.classList.remove('rw');busy=false;lockUntil=0}})}
-story.querySelector('.hd .id').addEventListener('click',function(e){if(cur>0){e.preventDefault();rewind()}});
+story.querySelector('.hd .id').addEventListener('click',function(e){if(e.metaKey||e.ctrlKey||e.shiftKey||e.button)return;e.preventDefault();if(cur>0)rewind()});
 /* haptic tick: vibration on Android; on iPhone, toggling a hidden switch control gives a tap in recent Safari */
 var hp=document.createElement('label');hp.setAttribute('aria-hidden','true');hp.style.cssText='position:fixed;left:-99px;top:0;width:1px;height:1px;overflow:hidden;opacity:0';
 hp.innerHTML='<input type="checkbox" switch tabindex="-1">';document.body.appendChild(hp);
