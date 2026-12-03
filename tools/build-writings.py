@@ -16,8 +16,8 @@ POSTS = [
    date="2026-12", shown="December 2026",
    desc="After a while in business you start to see patterns, and the hardest part is turning down the small things that would make money.",
    body=[("p","When you have been in business for a while, you start to see patterns."),
-         ("p","Small opportunities keep appearing around you. You know that if you took them, they would make money. That is exactly when it matters most not to take them."),
-         ("p","Focus spread thin across many things holds back growth in the one thing that makes you the most money.")]),
+         ("p","Small opportunities keep appearing around you. You know that if you took them, they would make money. That is exactly why you shouldn't do it."),
+         ("p","Diluted focus grows nothing, and the primary business that makes you the most money will never grow.")]),
  dict(slug="key-lessons-from-being-a-founder",
    title="Key lessons I've learned from being a founder",
    date="2024-06-17", shown="June 17, 2024",
@@ -38,7 +38,7 @@ FONT = "@font-face{font-family:Inter;font-style:normal;font-weight:400 600;font-
 NAV = """nav{display:flex;align-items:center;gap:22px}
 nav a{color:#fff;text-decoration:underline;text-decoration-color:#4a4a4a;text-underline-offset:5px;font-size:16px;white-space:nowrap;transition:color .18s ease,text-decoration-color .18s ease}
 nav a:hover,nav a[aria-current]{color:#fff;text-decoration-color:#fff}"""
-def head(title, desc, url, extra_og=""):
+def head(title, desc, url, extra_og="", preload=""):
     return f"""<!doctype html>
 <html lang="en">
 <head>
@@ -58,7 +58,7 @@ def head(title, desc, url, extra_og=""):
 <meta name="twitter:title" content="{E(title)}">
 <meta name="twitter:description" content="{E(desc)}">
 <link rel="icon" href="{ICON}">
-<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>"""
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>{preload}"""
 
 # ---------- list page ----------
 groups=[]
@@ -72,7 +72,8 @@ items = "\n".join(
   + '\n</ul>\n</li>' for y,ps in groups)
 list_html = head("Writings | Jasim Mohammed",
   "Writings by Jasim Mohammed on building and running businesses.",
-  "https://jasimmohammed.co/writings", '\n<meta property="og:type" content="website">') + f"""
+  "https://jasimmohammed.co/writings", '\n<meta property="og:type" content="website">',
+  '\n<link rel="preload" href="/assets/img/writings-800.webp" as="image" type="image/webp" imagesrcset="/assets/img/writings-800.webp 800w, /assets/img/writings-1600.webp 1600w" imagesizes="(max-width:900px) 100vw, 56vw" fetchpriority="high">') + f"""
 <style>
 {FONT}
 *{{box-sizing:border-box}}
@@ -80,7 +81,7 @@ html{{-webkit-text-size-adjust:100%;height:100%}}
 body{{margin:0;height:100%;overflow:hidden;background:#000000;color:#ededed;font:18px/28px Inter,sans-serif;-webkit-font-smoothing:antialiased}}
 ::selection{{background:#ededed;color:#000000}}
 a{{color:inherit}}
-.scene{{height:100%;display:grid;grid-template-columns:calc(min(46vw,640px) + 128px) minmax(460px,1fr);overflow:hidden}}
+.scene{{height:100%;display:grid;grid-template-columns:min(calc(100svh * 0.75),56vw) minmax(420px,1fr);overflow:hidden}}
 .ph{{position:relative;margin:0;overflow:hidden;background:#000}}
 .ph img{{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 42%}}
 .side{{display:flex;flex-direction:column;min-width:0;padding:56px 64px 48px;overflow-y:auto;overscroll-behavior:contain}}
@@ -101,7 +102,7 @@ main{{flex:1;display:flex;align-items:flex-end;padding-top:56px}}
 html,body{{height:auto;overflow:visible}}
 body{{font-size:16px;line-height:25px}}
 .scene{{display:block;height:auto}}
-.ph{{height:auto;aspect-ratio:1194/1400}}
+.ph{{height:auto;aspect-ratio:3/4}}
 .side{{padding:20px 20px 48px;overflow:visible}}
 .id b{{font-size:22px;line-height:28px}}
 nav a{{font-size:15px}}
@@ -113,7 +114,7 @@ main{{display:block;padding-top:26px}}
 </head>
 <body>
 <div class="scene">
-<figure class="ph"><img src="/assets/img/hilltop-full.jpg" alt="Jasim Mohammed in silhouette on a hilltop at dusk" width="1194" height="1400" fetchpriority="high"></figure>
+<figure class="ph"><img src="/assets/img/writings-1600.webp" srcset="/assets/img/writings-800.webp 800w, /assets/img/writings-1600.webp 1600w" sizes="(max-width:900px) 100vw, 56vw" alt="Jasim Mohammed in silhouette on a hilltop at dusk" width="1600" height="2133" fetchpriority="high"></figure>
 <div class="side">
 <header class="hd">
 <a class="id" href="/"><b>Jasim Mohammed</b></a>
@@ -150,9 +151,9 @@ body{{margin:0;background:#000000;color:#cfcfcf;font:18px/31px Inter,sans-serif;
 .id{{display:flex;align-items:center;gap:26px;min-width:0;text-decoration:none;color:inherit}}
 .id b{{font-size:24px;line-height:32px;font-weight:600;color:#fff;letter-spacing:-.01em}}
 {NAV}
-article{{padding:72px 0 96px}}
-.dt{{color:#8f8f8f;font-size:13px;line-height:20px;margin:0 0 12px}}
-h1{{font-size:34px;line-height:43px;font-weight:600;color:#fff;margin:0 0 36px;letter-spacing:-.015em}}
+article.w{{padding:124px 24px 96px}}
+h1{{font-size:34px;line-height:43px;font-weight:600;color:#fff;margin:0 0 16px;letter-spacing:-.015em}}
+.dt{{color:#8f8f8f;font-size:13px;line-height:20px;margin:0 0 44px}}
 h2{{font-size:20px;line-height:29px;font-weight:600;color:#fff;margin:44px 0 14px;letter-spacing:-.01em}}
 p{{margin:0 0 22px}}
 .lead{{color:#ededed}}
@@ -164,8 +165,9 @@ body{{font-size:17px;line-height:29px}}
 .hd{{padding-top:36px;gap:16px}}
 .id b{{font-size:20px;line-height:27px}}
 nav a{{font-size:15px}}
-article{{padding:44px 0 72px}}
-h1{{font-size:27px;line-height:35px;margin-bottom:28px}}
+article.w{{padding:76px 24px 72px}}
+h1{{font-size:27px;line-height:35px;margin-bottom:12px}}
+.dt{{margin-bottom:34px}}
 h2{{font-size:18px;line-height:26px;margin:36px 0 12px}}
 }}
 </style>
@@ -188,8 +190,8 @@ h2{{font-size:18px;line-height:26px;margin:36px 0 12px}}
 <nav aria-label="Primary"><a href="/writings">Writings</a></nav>
 </header>
 <article class="w">
-<p class="dt"><time datetime="{p["date"]}">{p["date"][:4]}</time></p>
 <h1>{E(p["title"])}</h1>
+<p class="dt"><time datetime="{p["date"]}">{p["date"][:4]}</time></p>
 {body}
 <p class="end">Written by Jasim Mohammed. More on <a class="in" href="https://www.linkedin.com/in/jasimmohammedco" rel="me">LinkedIn</a>, or go back to <a class="in" href="/writings">Writings</a>.</p>
 </article>

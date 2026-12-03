@@ -14,7 +14,9 @@ A single black page. No framework, no build step.
 ├── writings/<slug>/index.html       One writing
 ├── assets/
 │   ├── fonts/inter.woff2            Inter (SIL Open Font License), weights 400–600, Latin subset
-│   └── img/                         Portrait + story/ photos (≤1400px, lazy-loaded)
+│   ├── img/                         WebP photos (portrait, story/, writings)
+├── tools/build-writings.py          Regenerates the Writings pages and sitemap
+├── tools/build-headers.py           Rebuilds vercel.json CSP hashes after any HTML change
 ├── robots.txt
 ├── sitemap.xml
 └── vercel.json                      Clean URLs, legacy redirects, cache + security headers
