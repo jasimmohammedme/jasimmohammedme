@@ -3,6 +3,13 @@ E = lambda t: html.escape(t, quote=True)
 ROOT = sys.argv[1]
 # newest first. body: ("p", text) paragraph, ("h", text) heading
 POSTS = [
+ dict(slug="business-lessons-from-this-year",
+   title="Business lessons from this year",
+   date="2026-12", shown="December 2026",
+   desc="After a while in business you start to see patterns, and the hardest part is turning down the small things that would make money.",
+   body=[("p","When you have been in business for a while, you start to see patterns."),
+         ("p","Small opportunities keep appearing around you. You know that if you took them, they would make money. That is exactly why you shouldn't do it."),
+         ("p","Diluted focus grows nothing, and the primary business that makes you the most money will never grow.")]),
  dict(slug="scalevirtual-for-the-agency-world",
    title="scalevirtual for the agency world",
    date="2026-12", shown="December 2026",
@@ -11,13 +18,6 @@ POSTS = [
          ("p","The market will soon be full of available talent, but not all of it will be A-level, and finding top talent for the next generation of tools and companies will get harder. Generic VA agencies will fade. The teams that grow will be the ones that combine AI agents with skilled humans who manage them."),
          ("p","So I thought: what if I train and build an A-level team around me that is useful to other companies? Instead of a one-off hire, they get an army of AI agents plus skilled people who actually know how to manage those agents and workflows. That is the bet I made when I started scalevirtual."),
          ("p","It is also about helping people who have been laid off and are now starting their own businesses. They don't need a big team. They need leverage.")]),
- dict(slug="business-lessons-from-this-year",
-   title="Business lessons from this year",
-   date="2026-12", shown="December 2026",
-   desc="After a while in business you start to see patterns, and the hardest part is turning down the small things that would make money.",
-   body=[("p","When you have been in business for a while, you start to see patterns."),
-         ("p","Small opportunities keep appearing around you. You know that if you took them, they would make money. That is exactly why you shouldn't do it."),
-         ("p","Diluted focus grows nothing, and the primary business that makes you the most money will never grow.")]),
  dict(slug="key-lessons-from-being-a-founder",
    title="Key lessons I've learned from being a founder",
    date="2024-06-17", shown="June 17, 2024",
